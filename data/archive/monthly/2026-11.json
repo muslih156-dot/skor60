@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-11",
-  "last_updated_utc": "2026-11-29T01:28:00Z",
+  "last_updated_utc": "2026-11-29T01:33:04Z",
   "total_records": 355,
   "matches": [
     {
@@ -35,10 +35,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-11-29T01:33:04Z",
+          "timestamp_wita": "2026-11-29T09:33:04.297822+08:00",
+          "clock": "90'+3'",
+          "minute": 90,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 88,
+          "clock_display": "88'",
+          "period": 2,
+          "team": "FC Cincinnati",
+          "scorer": "Samuel Gidi",
+          "type": "Goal - Volley",
+          "text": "Goal! FC Cincinnati 1, Nashville SC 0. Samuel Gidi (FC Cincinnati) right footed shot from the centre of the box to the bottom left corner. Assisted by Evander with a cross.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -51,11 +72,11 @@
       "actual_roi_contribution": null,
       "is_major": true,
       "created_at": "2026-11-29T01:01:07Z",
-      "updated_at": "2026-11-29T01:28:00Z",
+      "updated_at": "2026-11-29T01:33:04Z",
       "last_verified_at": "2026-11-29T01:01:07Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401933722 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401933722 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -1904,7 +1925,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-11-29T01:28:00Z",
+      "updated_at": "2026-11-29T01:33:04Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
