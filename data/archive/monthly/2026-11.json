@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-11",
-  "last_updated_utc": "2026-11-29T17:33:02Z",
+  "last_updated_utc": "2026-11-29T17:37:57Z",
   "total_records": 373,
   "matches": [
     {
@@ -50,24 +50,26 @@
         {
           "minute": 69,
           "clock_display": "69'",
-          "period": 2,
-          "team": "RB Salzburg",
+          "period": 0,
+          "team_id": "2790",
           "scorer": "Bartosz Mazurek",
           "type": "Goal",
-          "text": "Bartosz Mazurek (RB Salzburg) Goal at 69'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 72,
           "clock_display": "72'",
-          "period": 2,
-          "team": "LASK Linz",
+          "period": 0,
+          "team_id": "4411",
           "scorer": "Xavier Mbuyamba",
           "type": "Goal",
-          "text": "Xavier Mbuyamba (LASK Linz) Goal at 72'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-1",
@@ -83,7 +85,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T17:20:53Z",
-      "updated_at": "2026-11-29T17:33:01Z",
+      "updated_at": "2026-11-29T17:37:56Z",
       "last_verified_at": "2026-11-29T17:20:53Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -160,7 +162,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T17:20:53Z",
-      "updated_at": "2026-11-29T17:33:01Z",
+      "updated_at": "2026-11-29T17:37:56Z",
       "last_verified_at": "2026-11-29T17:20:53Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -3432,7 +3434,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-11-29T17:33:02Z",
+      "updated_at": "2026-11-29T17:37:57Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
