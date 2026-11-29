@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-11-29T15:43:02Z",
+  "last_updated_utc": "2026-11-29T15:48:06Z",
   "total_records": 407,
   "matches": [
     {
@@ -52,7 +52,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T15:20:56Z",
-      "updated_at": "2026-11-29T15:43:02Z",
+      "updated_at": "2026-11-29T15:48:05Z",
       "last_verified_at": "2026-11-29T15:20:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -115,24 +115,26 @@
         {
           "minute": 75,
           "clock_display": "75'",
-          "period": 2,
-          "team": "Örgryte IS",
+          "period": 0,
+          "team_id": "131552",
           "scorer": "Tobias Sana",
           "type": "Goal",
-          "text": "Tobias Sana (Örgryte IS) Goal at 75'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 81,
           "clock_display": "81'",
-          "period": 2,
-          "team": "Örgryte IS",
+          "period": 0,
+          "team_id": "131552",
           "scorer": "Viktor Ekblom",
           "type": "Goal",
-          "text": "Viktor Ekblom (Örgryte IS) Goal at 81'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-2",
@@ -148,7 +150,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T15:20:56Z",
-      "updated_at": "2026-11-29T15:43:01Z",
+      "updated_at": "2026-11-29T15:48:05Z",
       "last_verified_at": "2026-11-29T15:20:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -203,7 +205,7 @@
       "actual_roi_contribution": null,
       "is_major": true,
       "created_at": "2026-11-29T15:15:57Z",
-      "updated_at": "2026-11-29T15:43:02Z",
+      "updated_at": "2026-11-29T15:48:06Z",
       "last_verified_at": "2026-11-29T15:15:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -2859,7 +2861,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-11-29T15:43:02Z",
+      "updated_at": "2026-11-29T15:48:06Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
