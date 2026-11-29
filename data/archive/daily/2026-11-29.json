@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-11-29",
-  "last_updated_utc": "2026-11-29T14:38:07Z",
+  "last_updated_utc": "2026-11-29T14:43:07Z",
   "total_records": 7,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T14:25:56Z",
-      "updated_at": "2026-11-29T14:38:07Z",
+      "updated_at": "2026-11-29T14:43:07Z",
       "last_verified_at": "2026-11-29T14:25:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -114,24 +114,26 @@
         {
           "minute": 63,
           "clock_display": "63'",
-          "period": 2,
-          "team": "Osasuna",
+          "period": 0,
+          "team_id": "97",
           "scorer": "Rubén García",
           "type": "Goal",
-          "text": "Goal! Valencia 0, Osasuna 1. Rubén García (Osasuna) left footed shot from the centre of the box to the top left corner. Assisted by Raúl Moro.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 2,
-          "team": "Valencia",
+          "period": 0,
+          "team_id": "94",
           "scorer": "Hugo Duro",
           "type": "Goal - Header",
-          "text": "Goal! Valencia 1, Osasuna 1. Hugo Duro (Valencia) header from the centre of the box to the top right corner. Assisted by David Otorbi with a cross.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-1",
@@ -147,7 +149,7 @@
       "actual_roi_contribution": null,
       "is_major": true,
       "created_at": "2026-11-29T14:20:58Z",
-      "updated_at": "2026-11-29T14:38:07Z",
+      "updated_at": "2026-11-29T14:43:07Z",
       "last_verified_at": "2026-11-29T14:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
