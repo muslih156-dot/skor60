@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-11",
-  "last_updated_utc": "2026-11-29T00:47:58Z",
+  "last_updated_utc": "2026-11-29T00:53:04Z",
   "total_records": 354,
   "matches": [
     {
@@ -44,23 +44,42 @@
           "score": "0-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-11-29T00:53:04Z",
+          "timestamp_wita": "2026-11-29T08:53:04.324181+08:00",
+          "clock": "89'",
+          "minute": 89,
+          "score": "0-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 62,
           "clock_display": "62'",
-          "period": 0,
-          "team_id": "131451",
+          "period": 2,
+          "team": "Lexington SC",
           "scorer": "Hannah White",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Hannah White (Lexington SC) Goal at 62'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 85,
+          "clock_display": "85'",
+          "period": 2,
+          "team": "Lexington SC",
+          "scorer": "Addie McCain",
+          "type": "Penalty - Scored",
+          "text": "Addie McCain (Lexington SC) Penalty - Scored at 85'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-1",
+      "current_score": "0-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -73,11 +92,11 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T00:25:50Z",
-      "updated_at": "2026-11-29T00:47:58Z",
+      "updated_at": "2026-11-29T00:53:04Z",
       "last_verified_at": "2026-11-29T00:25:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401878603 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401878603 masih berstatus Second Half (Skor saat ini: 0-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -128,7 +147,7 @@
       "actual_roi_contribution": null,
       "is_major": true,
       "created_at": "2026-11-29T00:20:59Z",
-      "updated_at": "2026-11-29T00:47:58Z",
+      "updated_at": "2026-11-29T00:53:04Z",
       "last_verified_at": "2026-11-29T00:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -1800,7 +1819,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-11-29T00:47:58Z",
+      "updated_at": "2026-11-29T00:53:04Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
