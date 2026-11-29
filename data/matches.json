@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-11-29T13:58:02Z",
+  "last_updated_utc": "2026-11-29T14:03:09Z",
   "total_records": 401,
   "matches": [
     {
@@ -52,7 +52,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T13:50:59Z",
-      "updated_at": "2026-11-29T13:58:01Z",
+      "updated_at": "2026-11-29T14:03:09Z",
       "last_verified_at": "2026-11-29T13:50:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -107,7 +107,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T13:50:59Z",
-      "updated_at": "2026-11-29T13:58:01Z",
+      "updated_at": "2026-11-29T14:03:09Z",
       "last_verified_at": "2026-11-29T13:50:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -170,24 +170,26 @@
         {
           "minute": 62,
           "clock_display": "62'",
-          "period": 2,
-          "team": "Rostov",
+          "period": 0,
+          "team_id": "3852",
           "scorer": "Olakunle Olusegun",
           "type": "Goal",
-          "text": "Olakunle Olusegun (Rostov) Goal at 62'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 71,
           "clock_display": "71'",
-          "period": 2,
-          "team": "Krasnodar",
+          "period": 0,
+          "team_id": "11336",
           "scorer": "Lucas Olaza",
           "type": "Penalty - Scored",
-          "text": "Lucas Olaza (Krasnodar) Penalty - Scored at 71'",
+          "is_own_goal": false,
+          "is_penalty": true,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-1",
@@ -203,7 +205,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T13:40:59Z",
-      "updated_at": "2026-11-29T13:58:02Z",
+      "updated_at": "2026-11-29T14:03:09Z",
       "last_verified_at": "2026-11-29T13:40:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -2322,7 +2324,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-11-29T13:58:02Z",
+      "updated_at": "2026-11-29T14:03:09Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
