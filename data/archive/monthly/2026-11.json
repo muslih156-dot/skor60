@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-11",
-  "last_updated_utc": "2026-11-29T14:43:07Z",
+  "last_updated_utc": "2026-11-29T14:47:47Z",
   "total_records": 362,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-29T14:25:56Z",
-      "updated_at": "2026-11-29T14:43:07Z",
+      "updated_at": "2026-11-29T14:47:47Z",
       "last_verified_at": "2026-11-29T14:25:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -108,35 +108,53 @@
           "score": "1-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-11-29T14:47:47Z",
+          "timestamp_wita": "2026-11-29T22:47:47.727375+08:00",
+          "clock": "90'",
+          "minute": 90,
+          "score": "1-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 63,
           "clock_display": "63'",
-          "period": 0,
-          "team_id": "97",
+          "period": 2,
+          "team": "Osasuna",
           "scorer": "Rubén García",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Goal! Valencia 0, Osasuna 1. Rubén García (Osasuna) left footed shot from the centre of the box to the top left corner. Assisted by Raúl Moro.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         },
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 0,
-          "team_id": "94",
+          "period": 2,
+          "team": "Valencia",
           "scorer": "Hugo Duro",
           "type": "Goal - Header",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Goal! Valencia 1, Osasuna 1. Hugo Duro (Valencia) header from the centre of the box to the top right corner. Assisted by David Otorbi with a cross.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 88,
+          "clock_display": "88'",
+          "period": 2,
+          "team": "Osasuna",
+          "scorer": "Asier Osambela",
+          "type": "Goal",
+          "text": "Goal! Valencia 1, Osasuna 2. Asier Osambela (Osasuna) right footed shot from the centre of the box to the bottom left corner. Assisted by Rubén García with a cross following a corner.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "1-1",
+      "current_score": "1-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -149,11 +167,11 @@
       "actual_roi_contribution": null,
       "is_major": true,
       "created_at": "2026-11-29T14:20:58Z",
-      "updated_at": "2026-11-29T14:43:07Z",
+      "updated_at": "2026-11-29T14:47:47Z",
       "last_verified_at": "2026-11-29T14:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401882787 masih berstatus Second Half (Skor saat ini: 1-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401882787 masih berstatus Second Half (Skor saat ini: 1-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -2533,7 +2551,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-11-29T14:43:07Z",
+      "updated_at": "2026-11-29T14:47:47Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
