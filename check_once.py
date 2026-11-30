@@ -77,7 +77,7 @@ def run_scan_cycle() -> Dict[str, Any]:
                     f"⏱ <b>Menit:</b> {minute}' (Babak 2)\n"
                     f"📊 <b>Skor Entry:</b> {score} | <b>Tempo:</b> {activity}\n"
                     f"💰 <b>Market:</b> Over 0.5 Goal After Entry\n"
-                    f"🕒 <b>Waktu (WITA):</b> {wita_time}"
+                    f"🕒 <b>Waktu (WIB):</b> {wita_time}"
                 )
                 send_telegram_message(telegram_msg, parse_mode="HTML")
             else:
