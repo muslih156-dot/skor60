@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Runtime logs, locks, backups, and SQLite temp files (DO NOT COMMIT)
+data/logs/
+data/backups/
+data/.db.lock
+data/*.db-wal
+data/*.db-shm
+data/*.tmp
+*.bak
+*.log
