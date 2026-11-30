@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-11",
-  "last_updated_utc": "2026-11-30T16:20:55Z",
+  "last_updated_utc": "2026-11-30T16:25:54Z",
   "total_records": 377,
   "matches": [
     {
@@ -35,12 +35,21 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-11-30T16:25:54Z",
+          "timestamp_wita": "2026-11-30T23:25:54.172582+07:00",
+          "clock": "93'",
+          "minute": 93,
+          "score": "0-0",
+          "match_status": "Penalties",
+          "note": "STATUS UPDATE"
         }
       ],
       "goal_events": [],
       "current_score": "0-0",
       "final_score": null,
-      "match_status": "Second Half",
+      "match_status": "Penalties",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -51,11 +60,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-11-30T15:50:59Z",
-      "updated_at": "2026-11-30T16:20:55Z",
+      "updated_at": "2026-11-30T16:25:54Z",
       "last_verified_at": "2026-11-30T15:50:59Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401937002 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401937002 masih berstatus Penalties (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -3769,7 +3778,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-11-30T16:20:55Z",
+      "updated_at": "2026-11-30T16:25:54Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
