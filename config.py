@@ -15,8 +15,8 @@ from typing import Dict, List, Set
 DEFAULT_STAKE: int = 50_000
 SIMULATED_ODDS: float = 1.80
 CURRENCY: str = "IDR"
-TIMEZONE_NAME: str = "Asia/Makassar"  # WITA (UTC+8)
-TRADING_DAY_CUTOFF_HOUR: int = 12     # Cut-off pukul 12:00 WITA
+TIMEZONE_NAME: str = "Asia/Jakarta"   # WIB (UTC+7)
+TRADING_DAY_CUTOFF_HOUR: int = 12     # Cut-off pukul 12:00 WIB
 
 # =====================================================================
 # 2. PARAMETER STRATEGI DETEKSI KANDIDAT
