@@ -23,6 +23,7 @@ import requests
 from config import DEFAULT_STAKE
 from database import TradingDatabase, save_scan_metadata
 from espn_client import fetch_live_match, fetch_match_detail, fetch_match_events
+from odds_provider import get_odds_with_fallback
 from parser import detect_candidate, format_iso_utc_and_wita
 from settlement import audit_result, validate_final_result
 from telegram_notifier import send_telegram_message
@@ -53,6 +54,17 @@ def run_scan_cycle() -> Dict[str, Any]:
 
         cand_eval = detect_candidate(parsed_match)
         if cand_eval["is_candidate"]:
+            # Jika ESPN tidak menyediakan odds aktual, hitung otomatis via Poisson + margin bandar 6%
+            score_dict = parsed_match.get("score") or {}
+            if score_dict.get("odds_entry") is None:
+                est_odds = get_odds_with_fallback(
+                    home_team=str(score_dict.get("home_team") or ""),
+                    away_team=str(score_dict.get("away_team") or ""),
+                    league_name=str(score_dict.get("league") or "Unknown League"),
+                )
+                score_dict["odds_entry"] = est_odds["odds"]
+                score_dict["odds_source"] = est_odds["source"]
+
             record, created = db.insert_candidate_idempotent(
                 parsed_match=parsed_match,
                 detected_dt_utc=cycle_start,
@@ -68,6 +80,9 @@ def run_scan_cycle() -> Dict[str, Any]:
                 minute = html.escape(str(record.get("minute_detected", "60-66")))
                 score = html.escape(str(record.get("score_at_entry", "0-0")))
                 activity = html.escape(str(record.get("activity_label", "NORMAL")))
+                odds_val = record.get("odds_entry")
+                odds_src = html.escape(str(record.get("odds_source", "Est")))
+                odds_str = f"{float(odds_val):.2f} ({odds_src})" if odds_val is not None else "1.80 (Sim)"
                 wita_time = html.escape(str(record.get("detected_at_wita", cycle_wita_str)))
 
                 telegram_msg = (
@@ -76,6 +91,7 @@ def run_scan_cycle() -> Dict[str, Any]:
                     f"🏆 <b>League:</b> {league}\n"
                     f"⏱ <b>Menit:</b> {minute}' (Babak 2)\n"
                     f"📊 <b>Skor Entry:</b> {score} | <b>Tempo:</b> {activity}\n"
+                    f"📈 <b>Est. Odds:</b> {odds_str}\n"
                     f"💰 <b>Market:</b> Over 0.5 Goal After Entry\n"
                     f"🕒 <b>Waktu (WIB):</b> {wita_time}"
                 )
