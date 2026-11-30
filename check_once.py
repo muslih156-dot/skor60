@@ -26,6 +26,7 @@ from espn_client import fetch_live_match, fetch_match_detail, fetch_match_events
 from odds_provider import get_odds_with_fallback
 from parser import detect_candidate, format_iso_utc_and_wita
 from settlement import audit_result, validate_final_result
+from summary_notifier import process_scheduled_summaries
 from telegram_notifier import send_telegram_message
 
 
@@ -155,6 +156,9 @@ def run_scan_cycle() -> Dict[str, Any]:
         db.sync_archives()
     db.checkpoint_wal()
 
+    # 4b. Cek pengiriman rekap otomatis (Harian cut-off 12:00 WIB, Mingguan, Bulanan)
+    summary_status = process_scheduled_summaries(now_utc=datetime.now(timezone.utc))
+
     # 5. Simpan metadata scan terakhir
     meta_summary = {
         "scan_timestamp_utc": cycle_utc_str,
@@ -173,6 +177,7 @@ def run_scan_cycle() -> Dict[str, Any]:
         "pending_matches_checked": len(pending_records),
         "matches_settled_this_cycle": settled_this_cycle,
         "matches_flagged_review": review_flagged_count,
+        "summary_notifications": summary_status,
         "endpoint_logs": scan_res["endpoint_logs"],
     }
     save_scan_metadata(meta_summary)
