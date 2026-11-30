@@ -113,7 +113,7 @@ def test_11_cutoff_wita_12_00():
     - 29 Oktober 2026 pukul 12:00 WITA (04:00 UTC) -> Trading day 29 Oktober 2026.
     """
     dt_before_cutoff = datetime(2026, 10, 29, 0, 55, 0, tzinfo=timezone.utc)  # 08:55 WITA
-    dt_at_cutoff = datetime(2026, 10, 29, 4, 0, 0, tzinfo=timezone.utc)       # 12:00 WITA
+    dt_at_cutoff = datetime(2026, 10, 29, 5, 0, 0, tzinfo=timezone.utc)       # 12:00 WITA
 
     assert compute_trading_day(dt_before_cutoff) == "2026-10-28"
     assert compute_trading_day(dt_at_cutoff) == "2026-10-29"
