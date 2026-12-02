@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-02",
-  "last_updated_utc": "2026-12-02T10:16:02Z",
+  "last_updated_utc": "2026-12-02T10:20:59Z",
   "total_records": 1,
   "matches": [
     {
@@ -50,13 +50,14 @@
         {
           "minute": 65,
           "clock_display": "65'",
-          "period": 2,
-          "team": "Australia",
+          "period": 0,
+          "team_id": "2751",
           "scorer": "Amy Sayer",
           "type": "Goal",
-          "text": "Goal! Australia 1, Colombia 0. Amy Sayer (Australia) left footed shot from the centre of the box to the bottom right corner. Assisted by Caitlin Foord.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -72,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T10:10:58Z",
-      "updated_at": "2026-12-02T10:16:02Z",
+      "updated_at": "2026-12-02T10:20:59Z",
       "last_verified_at": "2026-12-02T10:10:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
