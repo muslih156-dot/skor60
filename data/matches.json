@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-02T03:01:11Z",
+  "last_updated_utc": "2026-12-02T03:05:52Z",
   "total_records": 432,
   "matches": [
     {
@@ -51,13 +51,14 @@
         {
           "minute": 62,
           "clock_display": "62'",
-          "period": 2,
-          "team": "Jamaica",
+          "period": 0,
+          "team_id": "2893",
           "scorer": "Drew Spence",
           "type": "Goal",
-          "text": "Goal! United States Women 0, Jamaica 1. Drew Spence (Jamaica) left footed shot from outside the box to the centre of the goal.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -73,7 +74,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T02:55:56Z",
-      "updated_at": "2026-12-02T03:01:11Z",
+      "updated_at": "2026-12-02T03:05:52Z",
       "last_verified_at": "2026-12-02T02:55:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -128,7 +129,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T02:51:00Z",
-      "updated_at": "2026-12-02T03:01:11Z",
+      "updated_at": "2026-12-02T03:05:52Z",
       "last_verified_at": "2026-12-02T02:51:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -4999,7 +5000,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-02T03:01:11Z",
+      "updated_at": "2026-12-02T03:05:52Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
