@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-02T21:31:08Z",
+  "last_updated_utc": "2026-12-02T21:35:55Z",
   "total_records": 19,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-02T21:31:02Z",
-      "updated_at": "2026-12-02T21:31:08Z",
+      "updated_at": "2026-12-02T21:35:55Z",
       "last_verified_at": "2026-12-02T21:31:02Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -106,7 +106,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T21:20:58Z",
-      "updated_at": "2026-12-02T21:31:08Z",
+      "updated_at": "2026-12-02T21:35:55Z",
       "last_verified_at": "2026-12-02T21:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -161,7 +161,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T21:20:58Z",
-      "updated_at": "2026-12-02T21:31:08Z",
+      "updated_at": "2026-12-02T21:35:55Z",
       "last_verified_at": "2026-12-02T21:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -215,13 +215,14 @@
         {
           "minute": 68,
           "clock_display": "68'",
-          "period": 2,
-          "team": "Fortuna Sittard",
+          "period": 0,
+          "team_id": "143",
           "scorer": "Anthony Descotte",
           "type": "Goal",
-          "text": "Anthony Descotte (Fortuna Sittard) Goal at 68'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -237,7 +238,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T21:20:58Z",
-      "updated_at": "2026-12-02T21:31:08Z",
+      "updated_at": "2026-12-02T21:35:55Z",
       "last_verified_at": "2026-12-02T21:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -291,13 +292,14 @@
         {
           "minute": 70,
           "clock_display": "70'",
-          "period": 2,
-          "team": "Cremonese",
+          "period": 0,
+          "team_id": "4050",
           "scorer": "Fellipe Jack",
           "type": "Goal",
-          "text": "Goal! Como 0, Cremonese 1. Fellipe Jack (Cremonese) left footed shot from more than 40 yards on the left wing to the bottom right corner following a fast break.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -313,7 +315,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T21:20:58Z",
-      "updated_at": "2026-12-02T21:31:08Z",
+      "updated_at": "2026-12-02T21:35:55Z",
       "last_verified_at": "2026-12-02T21:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -379,40 +381,48 @@
           "score": "1-0",
           "match_status": "Extra Time",
           "note": "STATUS UPDATE"
+        },
+        {
+          "timestamp_utc": "2026-12-02T21:35:55Z",
+          "timestamp_wita": "2026-12-03T04:35:55.513569+07:00",
+          "clock": "Final",
+          "minute": null,
+          "score": "1-0",
+          "match_status": "Final",
+          "note": "MATCH FINISHED"
         }
       ],
       "goal_events": [
         {
           "minute": 104,
           "clock_display": "104'",
-          "period": 0,
-          "team_id": "17565",
+          "period": 3,
+          "team": "Zamora CF",
           "scorer": "Juanje",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Goal! Zamora CF 1, Real Valladolid 0. Juanje Rodríguez (Zamora CF) right footed shot from the centre of the box to the centre of the goal.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
       "current_score": "1-0",
-      "final_score": null,
-      "match_status": "Extra Time",
-      "settlement_status": "PENDING",
-      "result": "PENDING",
-      "profit": 0,
-      "roi_contribution": 0.0,
-      "simulated_profit": 0,
-      "simulated_roi_contribution": 0.0,
-      "actual_profit": 0,
-      "actual_roi_contribution": 0.0,
+      "final_score": "0-0",
+      "match_status": "Final",
+      "settlement_status": "SETTLED",
+      "result": "LOSE",
+      "profit": -50000,
+      "roi_contribution": -100.0,
+      "simulated_profit": -50000,
+      "simulated_roi_contribution": -100.0,
+      "actual_profit": -50000,
+      "actual_roi_contribution": -100.0,
       "is_major": false,
       "created_at": "2026-12-02T20:20:59Z",
-      "updated_at": "2026-12-02T21:31:08Z",
-      "last_verified_at": "2026-12-02T20:20:59Z",
-      "verification_status": "AWAITING_REGULATION_CONFIRMATION",
+      "updated_at": "2026-12-02T21:35:55Z",
+      "last_verified_at": "2026-12-02T21:35:55Z",
+      "verification_status": "VERIFIED_OFFICIAL_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401936404 masih berstatus Extra Time (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401936404 masuk pada menit 63' dengan skor 0-0. Hingga status resmi Final, skor akhir waktu normal tetap 0-0 (tidak ada gol setelah entry) sehingga dinyatakan LOSE.",
       "audit_passed": true
     },
     {
