@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-02",
-  "last_updated_utc": "2026-12-02T21:11:04Z",
+  "last_updated_utc": "2026-12-02T21:16:03Z",
   "total_records": 3,
   "matches": [
     {
@@ -44,12 +44,33 @@
           "score": "0-0",
           "match_status": "Extra Time",
           "note": "STATUS UPDATE"
+        },
+        {
+          "timestamp_utc": "2026-12-02T21:16:03Z",
+          "timestamp_wita": "2026-12-03T04:16:03.489836+07:00",
+          "clock": "105'+3'",
+          "minute": 105,
+          "score": "1-0",
+          "match_status": "Live",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 104,
+          "clock_display": "104'",
+          "period": 3,
+          "team": "Zamora CF",
+          "scorer": "Juanje",
+          "type": "Goal",
+          "text": "Goal! Zamora CF 1, Real Valladolid 0. Juanje Rodríguez (Zamora CF) right footed shot from the centre of the box to the centre of the goal.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
-      "match_status": "Extra Time",
+      "match_status": "Live",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -60,11 +81,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-02T20:20:59Z",
-      "updated_at": "2026-12-02T21:11:04Z",
+      "updated_at": "2026-12-02T21:16:03Z",
       "last_verified_at": "2026-12-02T20:20:59Z",
-      "verification_status": "AWAITING_REGULATION_CONFIRMATION",
+      "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401936404 masih berstatus Extra Time (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401936404 masih berstatus Live (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
