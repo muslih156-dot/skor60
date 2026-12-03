@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-03T02:11:01Z",
+  "last_updated_utc": "2026-12-03T02:15:56Z",
   "total_records": 24,
   "matches": [
     {
@@ -50,13 +50,14 @@
         {
           "minute": 68,
           "clock_display": "68'",
-          "period": 2,
-          "team": "Grêmio",
+          "period": 0,
+          "team_id": "6273",
           "scorer": "Gustavo Martins",
           "type": "Goal - Header",
-          "text": "Goal! Grêmio 1, Mirassol 0. Gustavo Martins (Grêmio) header from the centre of the box to the centre of the goal. Assisted by Marlon with a cross following a set piece situation.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -72,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T02:01:17Z",
-      "updated_at": "2026-12-03T02:11:01Z",
+      "updated_at": "2026-12-03T02:15:56Z",
       "last_verified_at": "2026-12-03T02:01:17Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -126,24 +127,26 @@
         {
           "minute": 68,
           "clock_display": "68'",
-          "period": 2,
-          "team": "Corinthians",
+          "period": 0,
+          "team_id": "874",
           "scorer": "Matheus Bidu",
           "type": "Goal - Header",
-          "text": "Goal! Remo 0, Corinthians 1. Matheus Bidu (Corinthians) header from very close range to the centre of the goal. Assisted by Yuri Alberto following a corner.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 73,
           "clock_display": "73'",
-          "period": 2,
-          "team": "Corinthians",
+          "period": 0,
+          "team_id": "874",
           "scorer": "Yuri Alberto",
           "type": "Goal",
-          "text": "Goal! Remo 0, Corinthians 2. Yuri Alberto (Corinthians) left footed shot from the centre of the box to the bottom right corner. Assisted by Rodrigo Garro with a through ball.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-2",
@@ -159,7 +162,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T02:01:17Z",
-      "updated_at": "2026-12-03T02:11:01Z",
+      "updated_at": "2026-12-03T02:15:56Z",
       "last_verified_at": "2026-12-03T02:01:17Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -214,7 +217,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T02:01:17Z",
-      "updated_at": "2026-12-03T02:11:01Z",
+      "updated_at": "2026-12-03T02:15:56Z",
       "last_verified_at": "2026-12-03T02:01:17Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -269,7 +272,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T01:55:44Z",
-      "updated_at": "2026-12-03T02:11:01Z",
+      "updated_at": "2026-12-03T02:15:56Z",
       "last_verified_at": "2026-12-03T01:55:44Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
