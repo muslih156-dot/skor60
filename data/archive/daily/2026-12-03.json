@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-03",
-  "last_updated_utc": "2026-12-03T16:46:03Z",
+  "last_updated_utc": "2026-12-03T16:51:04Z",
   "total_records": 3,
   "matches": [
     {
@@ -44,35 +44,42 @@
           "score": "1-0",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-03T16:51:03Z",
+          "timestamp_wita": "2026-12-03T23:51:03.885399+07:00",
+          "clock": "90'+4'",
+          "minute": 90,
+          "score": "2-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 0,
-          "team_id": "5377",
+          "period": 2,
+          "team": "Brazil U17",
           "scorer": "Lucca Caramico",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Lucca Caramico (Brazil U17) Goal at 74'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         },
         {
           "minute": 89,
           "clock_display": "89'",
-          "period": 0,
-          "team_id": "5377",
+          "period": 2,
+          "team": "Brazil U17",
           "scorer": "Rodrigo Júnior",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Rodrigo Júnior (Brazil U17) Goal at 89'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "1-0",
+      "current_score": "2-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -85,11 +92,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-03T16:20:54Z",
-      "updated_at": "2026-12-03T16:46:03Z",
+      "updated_at": "2026-12-03T16:51:03Z",
       "last_verified_at": "2026-12-03T16:20:54Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401937004 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401937004 masih berstatus Second Half (Skor saat ini: 2-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
