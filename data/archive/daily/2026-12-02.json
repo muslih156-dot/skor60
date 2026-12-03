@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-02",
-  "last_updated_utc": "2026-12-03T03:01:25Z",
+  "last_updated_utc": "2026-12-03T03:05:59Z",
   "total_records": 14,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-03T02:25:50Z",
-      "updated_at": "2026-12-03T03:01:25Z",
+      "updated_at": "2026-12-03T03:05:59Z",
       "last_verified_at": "2026-12-03T02:25:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
