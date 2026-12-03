@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-02",
-  "last_updated_utc": "2026-12-03T02:05:49Z",
+  "last_updated_utc": "2026-12-03T02:11:01Z",
   "total_records": 13,
   "matches": [
     {
@@ -35,10 +35,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-03T02:11:01Z",
+          "timestamp_wita": "2026-12-03T09:11:01.715853+07:00",
+          "clock": "74'",
+          "minute": 74,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 68,
+          "clock_display": "68'",
+          "period": 2,
+          "team": "Grêmio",
+          "scorer": "Gustavo Martins",
+          "type": "Goal - Header",
+          "text": "Goal! Grêmio 1, Mirassol 0. Gustavo Martins (Grêmio) header from the centre of the box to the centre of the goal. Assisted by Marlon with a cross following a set piece situation.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -51,11 +72,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T02:01:17Z",
-      "updated_at": "2026-12-03T02:05:49Z",
+      "updated_at": "2026-12-03T02:11:01Z",
       "last_verified_at": "2026-12-03T02:01:17Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401841347 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401841347 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -90,23 +111,42 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-03T02:11:01Z",
+          "timestamp_wita": "2026-12-03T09:11:01.776385+07:00",
+          "clock": "75'",
+          "minute": 75,
+          "score": "0-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 68,
           "clock_display": "68'",
-          "period": 0,
-          "team_id": "874",
+          "period": 2,
+          "team": "Corinthians",
           "scorer": "Matheus Bidu",
           "type": "Goal - Header",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Goal! Remo 0, Corinthians 1. Matheus Bidu (Corinthians) header from very close range to the centre of the goal. Assisted by Yuri Alberto following a corner.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 73,
+          "clock_display": "73'",
+          "period": 2,
+          "team": "Corinthians",
+          "scorer": "Yuri Alberto",
+          "type": "Goal",
+          "text": "Goal! Remo 0, Corinthians 2. Yuri Alberto (Corinthians) left footed shot from the centre of the box to the bottom right corner. Assisted by Rodrigo Garro with a through ball.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-0",
+      "current_score": "0-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -119,11 +159,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T02:01:17Z",
-      "updated_at": "2026-12-03T02:05:49Z",
+      "updated_at": "2026-12-03T02:11:01Z",
       "last_verified_at": "2026-12-03T02:01:17Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401841345 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401841345 masih berstatus Second Half (Skor saat ini: 0-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -174,7 +214,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T02:01:17Z",
-      "updated_at": "2026-12-03T02:05:49Z",
+      "updated_at": "2026-12-03T02:11:01Z",
       "last_verified_at": "2026-12-03T02:01:17Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -229,7 +269,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-03T01:55:44Z",
-      "updated_at": "2026-12-03T02:05:49Z",
+      "updated_at": "2026-12-03T02:11:01Z",
       "last_verified_at": "2026-12-03T01:55:44Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
