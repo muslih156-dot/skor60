@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-03T16:25:56Z",
+  "last_updated_utc": "2026-12-03T16:31:05Z",
   "total_records": 28,
   "matches": [
     {
@@ -37,7 +37,20 @@
           "note": "ENTRY"
         }
       ],
-      "goal_events": [],
+      "goal_events": [
+        {
+          "minute": 74,
+          "clock_display": "74'",
+          "period": 0,
+          "team_id": "5377",
+          "scorer": "Lucca Caramico",
+          "type": "Goal",
+          "is_own_goal": false,
+          "is_penalty": false,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        }
+      ],
       "current_score": "0-0",
       "final_score": null,
       "match_status": "Second Half",
@@ -51,7 +64,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-03T16:20:54Z",
-      "updated_at": "2026-12-03T16:25:56Z",
+      "updated_at": "2026-12-03T16:31:05Z",
       "last_verified_at": "2026-12-03T16:20:54Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -90,10 +103,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-03T16:31:05Z",
+          "timestamp_wita": "2026-12-03T23:31:05.447464+07:00",
+          "clock": "90'+1'",
+          "minute": 90,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 90,
+          "clock_display": "90'",
+          "period": 2,
+          "team": "Al Shabab",
+          "scorer": "Yannick Carrasco",
+          "type": "Penalty - Scored",
+          "text": "Yannick Carrasco (Al Shabab) Penalty - Scored at 90'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -106,11 +140,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-03T16:01:18Z",
-      "updated_at": "2026-12-03T16:25:56Z",
+      "updated_at": "2026-12-03T16:31:05Z",
       "last_verified_at": "2026-12-03T16:01:18Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401900440 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401900440 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
