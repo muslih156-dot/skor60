@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-05",
-  "last_updated_utc": "2026-12-05T18:35:51Z",
+  "last_updated_utc": "2026-12-05T18:40:54Z",
   "total_records": 7,
   "matches": [
     {
@@ -35,23 +35,42 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-05T18:40:54Z",
+          "timestamp_wita": "2026-12-06T01:40:54.548535+07:00",
+          "clock": "84'",
+          "minute": 84,
+          "score": "2-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 78,
           "clock_display": "78'",
-          "period": 0,
-          "team_id": "13313",
+          "period": 2,
+          "team": "South Africa",
           "scorer": "Hildah Magaia",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Hildah Magaia (South Africa) Goal at 78'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 80,
+          "clock_display": "80'",
+          "period": 2,
+          "team": "South Africa",
+          "scorer": "Noxolo Cesane",
+          "type": "Goal",
+          "text": "Noxolo Cesane (South Africa) Goal at 80'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-0",
+      "current_score": "2-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -64,11 +83,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-05T18:20:57Z",
-      "updated_at": "2026-12-05T18:35:51Z",
+      "updated_at": "2026-12-05T18:40:54Z",
       "last_verified_at": "2026-12-05T18:20:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401932283 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401932283 masih berstatus Second Half (Skor saat ini: 2-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
