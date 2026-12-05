@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-05",
-  "last_updated_utc": "2026-12-05T16:46:03Z",
+  "last_updated_utc": "2026-12-05T16:51:07Z",
   "total_records": 6,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-05T16:35:46Z",
-      "updated_at": "2026-12-05T16:46:03Z",
+      "updated_at": "2026-12-05T16:51:07Z",
       "last_verified_at": "2026-12-05T16:35:46Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -99,6 +99,15 @@
           "score": "0-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-05T16:51:07Z",
+          "timestamp_wita": "2026-12-05T23:51:07.516286+07:00",
+          "clock": "83'",
+          "minute": 83,
+          "score": "1-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -112,9 +121,20 @@
           "text": "Riola Xhemaili (Switzerland) Penalty - Scored at 68'",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 81,
+          "clock_display": "81'",
+          "period": 2,
+          "team": "Austria",
+          "scorer": "Eileen Campbell",
+          "type": "Goal",
+          "text": "Eileen Campbell (Austria) Goal at 81'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-1",
+      "current_score": "1-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -127,11 +147,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-05T16:30:55Z",
-      "updated_at": "2026-12-05T16:46:03Z",
+      "updated_at": "2026-12-05T16:51:07Z",
       "last_verified_at": "2026-12-05T16:30:55Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401916357 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401916357 masih berstatus Second Half (Skor saat ini: 1-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -175,40 +195,48 @@
           "score": "0-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-05T16:51:07Z",
+          "timestamp_wita": "2026-12-05T23:51:07.599371+07:00",
+          "clock": "Final",
+          "minute": null,
+          "score": "0-1",
+          "match_status": "Final",
+          "note": "MATCH FINISHED"
         }
       ],
       "goal_events": [
         {
           "minute": 62,
           "clock_display": "62'",
-          "period": 0,
-          "team_id": "12633",
+          "period": 2,
+          "team": "Scotland",
           "scorer": "Lauren Davidson",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Lauren Davidson (Scotland) Goal at 62'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
       "current_score": "0-1",
-      "final_score": null,
-      "match_status": "Second Half",
-      "settlement_status": "PENDING",
-      "result": "PENDING",
-      "profit": 0,
-      "roi_contribution": 0.0,
-      "simulated_profit": 0,
-      "simulated_roi_contribution": 0.0,
-      "actual_profit": 0,
-      "actual_roi_contribution": 0.0,
+      "final_score": "0-1",
+      "match_status": "Final",
+      "settlement_status": "SETTLED",
+      "result": "WIN",
+      "profit": 31000,
+      "roi_contribution": 62.0,
+      "simulated_profit": 40000,
+      "simulated_roi_contribution": 80.0,
+      "actual_profit": 31000,
+      "actual_roi_contribution": 62.0,
       "is_major": false,
       "created_at": "2026-12-05T16:15:58Z",
-      "updated_at": "2026-12-05T16:46:03Z",
-      "last_verified_at": "2026-12-05T16:15:58Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "updated_at": "2026-12-05T16:51:07Z",
+      "last_verified_at": "2026-12-05T16:51:07Z",
+      "verification_status": "VERIFIED_OFFICIAL_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401916362 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401916362 masuk pada menit 60' dengan skor 0-0. Status resmi mencapai Final dengan skor akhir waktu normal 0-1. Minimal 1 gol tercipta setelah waktu entry sehingga dinyatakan WIN.",
       "audit_passed": true
     },
     {
@@ -243,27 +271,48 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-05T16:51:07Z",
+          "timestamp_wita": "2026-12-05T23:51:07.683047+07:00",
+          "clock": "Final",
+          "minute": null,
+          "score": "1-0",
+          "match_status": "Final",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
-      "final_score": null,
-      "match_status": "Second Half",
-      "settlement_status": "PENDING",
-      "result": "PENDING",
-      "profit": 0,
-      "roi_contribution": 0.0,
-      "simulated_profit": 0,
-      "simulated_roi_contribution": 0.0,
-      "actual_profit": 0,
-      "actual_roi_contribution": 0.0,
+      "goal_events": [
+        {
+          "minute": 90,
+          "clock_display": "90'+2'",
+          "period": 2,
+          "team": "Dundee",
+          "scorer": "Alfie Harrison",
+          "type": "Goal",
+          "text": "Alfie Harrison (Dundee) Goal at 90'+2'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
+      "final_score": "1-0",
+      "match_status": "Final",
+      "settlement_status": "SETTLED",
+      "result": "WIN",
+      "profit": 31000,
+      "roi_contribution": 62.0,
+      "simulated_profit": 40000,
+      "simulated_roi_contribution": 80.0,
+      "actual_profit": 31000,
+      "actual_roi_contribution": 62.0,
       "is_major": false,
       "created_at": "2026-12-05T16:15:58Z",
-      "updated_at": "2026-12-05T16:46:03Z",
-      "last_verified_at": "2026-12-05T16:15:58Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "updated_at": "2026-12-05T16:51:07Z",
+      "last_verified_at": "2026-12-05T16:51:07Z",
+      "verification_status": "VERIFIED_OFFICIAL_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401878318 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401878318 masuk pada menit 60' dengan skor 0-0. Status resmi mencapai Final dengan skor akhir waktu normal 1-0. Minimal 1 gol tercipta setelah waktu entry sehingga dinyatakan WIN.",
       "audit_passed": true
     },
     {
