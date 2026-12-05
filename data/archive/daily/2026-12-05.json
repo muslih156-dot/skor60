@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-05",
-  "last_updated_utc": "2026-12-05T10:15:59Z",
+  "last_updated_utc": "2026-12-05T10:21:04Z",
   "total_records": 1,
   "matches": [
     {
@@ -50,13 +50,14 @@
         {
           "minute": 71,
           "clock_display": "71'",
-          "period": 2,
-          "team": "Western Sydney Wanderers FC",
+          "period": 0,
+          "team_id": "13696",
           "scorer": "Miguel Di Pizio",
           "type": "Goal",
-          "text": "Goal! Western Sydney Wanderers 1, Perth Glory 0. Miguel Di Pizio (Western Sydney Wanderers) left footed shot from the centre of the box to the centre of the goal. Assisted by Steven Ugarkovic.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -72,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-05T10:05:45Z",
-      "updated_at": "2026-12-05T10:15:59Z",
+      "updated_at": "2026-12-05T10:21:04Z",
       "last_verified_at": "2026-12-05T10:05:45Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
