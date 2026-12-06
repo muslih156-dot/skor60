@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-06T22:41:00Z",
+  "last_updated_utc": "2026-12-06T22:46:05Z",
   "total_records": 70,
   "matches": [
     {
@@ -73,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T22:25:43Z",
-      "updated_at": "2026-12-06T22:41:00Z",
+      "updated_at": "2026-12-06T22:46:05Z",
       "last_verified_at": "2026-12-06T22:25:43Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -127,13 +127,14 @@
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 2,
-          "team": "Cobresal",
+          "period": 0,
+          "team_id": "4133",
           "scorer": "Julián Brea",
           "type": "Goal",
-          "text": "Goal! Cobresal 1, Colo-Colo 0. Julián Brea (Cobresal) right footed shot from very close range to the bottom left corner. Assisted by Steffan Pino following a corner.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -149,7 +150,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T22:21:10Z",
-      "updated_at": "2026-12-06T22:41:00Z",
+      "updated_at": "2026-12-06T22:46:05Z",
       "last_verified_at": "2026-12-06T22:21:10Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -247,7 +248,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-06T22:15:53Z",
-      "updated_at": "2026-12-06T22:41:00Z",
+      "updated_at": "2026-12-06T22:46:05Z",
       "last_verified_at": "2026-12-06T22:15:53Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
