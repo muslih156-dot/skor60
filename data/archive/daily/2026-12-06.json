@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-06",
-  "last_updated_utc": "2026-12-06T19:01:15Z",
+  "last_updated_utc": "2026-12-06T19:06:02Z",
   "total_records": 14,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T19:01:15Z",
+      "updated_at": "2026-12-06T19:06:02Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -114,24 +114,26 @@
         {
           "minute": 65,
           "clock_display": "65'",
-          "period": 2,
-          "team": "Valencia",
+          "period": 0,
+          "team_id": "94",
           "scorer": "Pepelu",
           "type": "Penalty - Scored",
-          "text": "Goal! Getafe 0, Valencia 1. Pepelu (Valencia) converts the penalty with a right footed shot to the high centre of the goal.",
+          "is_own_goal": false,
+          "is_penalty": true,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 68,
           "clock_display": "68'",
-          "period": 2,
-          "team": "Valencia",
+          "period": 0,
+          "team_id": "94",
           "scorer": "Arnaut Danjuma",
           "type": "Goal",
-          "text": "Goal! Getafe 0, Valencia 2. Arnaut Danjuma (Valencia) right footed shot from the centre of the box to the bottom right corner. Assisted by Javi Guerra.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-2",
@@ -147,7 +149,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T19:01:15Z",
+      "updated_at": "2026-12-06T19:06:02Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -202,7 +204,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T19:01:15Z",
+      "updated_at": "2026-12-06T19:06:02Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -257,7 +259,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T19:01:15Z",
+      "updated_at": "2026-12-06T19:06:02Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -323,6 +325,15 @@
           "score": "3-0",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-06T19:06:02Z",
+          "timestamp_wita": "2026-12-07T02:06:02.390067+07:00",
+          "clock": "90'+5'",
+          "minute": 90,
+          "score": "3-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -355,12 +366,23 @@
           "team": "Charlotte FC",
           "scorer": "Pep Biel",
           "type": "Goal",
-          "text": "Goal! Charlotte FC 3, FC Cincinnati 0. Pep Biel (Charlotte FC) left footed shot from outside the box to the top left corner. Assisted by Allan Saint-Maximin.",
+          "text": "Goal! Charlotte FC 3, FC Cincinnati 0. Pep Biel (Charlotte FC) left footed shot from outside the box to the bottom left corner. Assisted by Allan Saint-Maximin.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 90,
+          "clock_display": "90'+4'",
+          "period": 2,
+          "team": "FC Cincinnati",
+          "scorer": "Kévin Denkey",
+          "type": "Goal",
+          "text": "Goal! Charlotte FC 3, FC Cincinnati 1. Kévin Denkey (FC Cincinnati) right footed shot from the centre of the box to the bottom right corner. Assisted by Ayoub Jabbari.",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "3-0",
+      "current_score": "3-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -373,11 +395,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-06T18:31:10Z",
-      "updated_at": "2026-12-06T19:01:15Z",
+      "updated_at": "2026-12-06T19:06:02Z",
       "last_verified_at": "2026-12-06T18:31:10Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401937455 masih berstatus Second Half (Skor saat ini: 3-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401937455 masih berstatus Second Half (Skor saat ini: 3-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
