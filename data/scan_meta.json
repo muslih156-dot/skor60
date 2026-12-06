@@ -1,6 +1,6 @@
 {
-  "scan_timestamp_utc": "2026-12-06T16:55:49Z",
-  "scan_timestamp_wita": "2026-12-06T23:55:49.949189+07:00",
+  "scan_timestamp_utc": "2026-12-06T17:01:04Z",
+  "scan_timestamp_wita": "2026-12-07T00:01:04.553332+07:00",
   "source_status": "DEGRADED_PARTIAL_FAILURE",
   "endpoints_queried": 70,
   "endpoints_succeeded": 45,
@@ -9,18 +9,16 @@
   "unique_events_count": 209,
   "matches_processed": 209,
   "matches_failed_parsing": 0,
-  "live_matches_seen": 14,
+  "live_matches_seen": 13,
   "new_candidates_detected": 0,
   "existing_candidates_skipped": 0,
   "pending_matches_checked": 2,
   "matches_settled_this_cycle": 0,
   "matches_flagged_review": 0,
   "summary_notifications": {
-    "checked_at_wib": "2026-12-06 23:55:52 WIB",
+    "checked_at_wib": "2026-12-07 00:01:08 WIB",
     "sent": [],
-    "skipped": [
-      "daily:2026-12-05"
-    ]
+    "skipped": []
   },
   "endpoint_logs": [
     {
@@ -28,7 +26,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 58.75,
+      "elapsed_ms": 192.37,
       "attempts": 1,
       "error": null
     },
@@ -37,7 +35,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 30.88,
+      "elapsed_ms": 55.77,
       "attempts": 1,
       "error": null
     },
@@ -46,7 +44,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 30.92,
+      "elapsed_ms": 32.25,
       "attempts": 1,
       "error": null
     },
@@ -55,7 +53,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 31.59,
+      "elapsed_ms": 71.63,
       "attempts": 1,
       "error": null
     },
@@ -64,7 +62,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 18.57,
+      "elapsed_ms": 66.57,
       "attempts": 1,
       "error": null
     },
@@ -73,7 +71,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 35.49,
+      "elapsed_ms": 83.28,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/aus.cup/scoreboard"
     },
@@ -82,7 +80,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.ffa_cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 217.42,
+      "elapsed_ms": 66.54,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/aus.ffa_cup/scoreboard"
     },
@@ -91,7 +89,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 48.99,
+      "elapsed_ms": 39.13,
       "attempts": 1,
       "error": null
     },
@@ -100,7 +98,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 30.22,
+      "elapsed_ms": 63.46,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard"
     },
@@ -109,7 +107,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 26.25,
+      "elapsed_ms": 20.49,
       "attempts": 1,
       "error": null
     },
@@ -118,7 +116,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 16.25,
+      "elapsed_ms": 22.75,
       "attempts": 1,
       "error": null
     },
@@ -127,7 +125,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chn.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 22.83,
+      "elapsed_ms": 23.41,
       "attempts": 1,
       "error": null
     },
@@ -136,7 +134,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chn.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 58.05,
+      "elapsed_ms": 62.5,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/chn.2/scoreboard"
     },
@@ -145,7 +143,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/chn.fa_cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 29.89,
+      "elapsed_ms": 62.7,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/chn.fa_cup/scoreboard"
     },
@@ -154,7 +152,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 26.76,
+      "elapsed_ms": 26.37,
       "attempts": 1,
       "error": null
     },
@@ -163,7 +161,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.sudamericana/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 36.61,
+      "elapsed_ms": 28.25,
       "attempts": 1,
       "error": null
     },
@@ -172,7 +170,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 11.48,
+      "elapsed_ms": 9.41,
       "attempts": 1,
       "error": null
     },
@@ -181,7 +179,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 16.68,
+      "elapsed_ms": 18.19,
       "attempts": 1,
       "error": null
     },
@@ -190,7 +188,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 28.63,
+      "elapsed_ms": 19.2,
       "attempts": 1,
       "error": null
     },
@@ -199,7 +197,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 26.85,
+      "elapsed_ms": 21.98,
       "attempts": 1,
       "error": null
     },
@@ -208,7 +206,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 16.0,
+      "elapsed_ms": 9.12,
       "attempts": 1,
       "error": null
     },
@@ -217,7 +215,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 19.07,
+      "elapsed_ms": 24.09,
       "attempts": 1,
       "error": null
     },
@@ -226,7 +224,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 14.52,
+      "elapsed_ms": 7.48,
       "attempts": 1,
       "error": null
     },
@@ -235,7 +233,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 17.18,
+      "elapsed_ms": 18.48,
       "attempts": 1,
       "error": null
     },
@@ -244,7 +242,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 42.66,
+      "elapsed_ms": 21.02,
       "attempts": 1,
       "error": null
     },
@@ -253,7 +251,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 16.64,
+      "elapsed_ms": 12.19,
       "attempts": 1,
       "error": null
     },
@@ -262,7 +260,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 39.72,
+      "elapsed_ms": 87.83,
       "attempts": 1,
       "error": null
     },
@@ -271,7 +269,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 32.55,
+      "elapsed_ms": 25.91,
       "attempts": 1,
       "error": null
     },
@@ -280,7 +278,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 12.87,
+      "elapsed_ms": 7.6,
       "attempts": 1,
       "error": null
     },
@@ -289,7 +287,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 15.41,
+      "elapsed_ms": 75.25,
       "attempts": 1,
       "error": null
     },
@@ -298,7 +296,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 13.73,
+      "elapsed_ms": 23.43,
       "attempts": 1,
       "error": null
     },
@@ -307,7 +305,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/idn.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 41.28,
+      "elapsed_ms": 59.24,
       "attempts": 1,
       "error": null
     },
@@ -316,7 +314,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/idn.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 40.72,
+      "elapsed_ms": 57.66,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/idn.2/scoreboard"
     },
@@ -325,7 +323,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/idn.cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 46.52,
+      "elapsed_ms": 58.98,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/idn.cup/scoreboard"
     },
@@ -334,7 +332,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 29.6,
+      "elapsed_ms": 7.93,
       "attempts": 1,
       "error": null
     },
@@ -343,7 +341,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 17.03,
+      "elapsed_ms": 42.47,
       "attempts": 1,
       "error": null
     },
@@ -352,7 +350,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 39.1,
+      "elapsed_ms": 19.35,
       "attempts": 1,
       "error": null
     },
@@ -361,7 +359,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 61.98,
+      "elapsed_ms": 54.56,
       "attempts": 1,
       "error": null
     },
@@ -370,7 +368,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 102.16,
+      "elapsed_ms": 59.69,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.2/scoreboard"
     },
@@ -379,7 +377,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.3/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 32.78,
+      "elapsed_ms": 91.47,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.3/scoreboard"
     },
@@ -388,7 +386,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 33.54,
+      "elapsed_ms": 64.07,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.cup/scoreboard"
     },
@@ -397,7 +395,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.emperor/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 47.62,
+      "elapsed_ms": 58.34,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.emperor/scoreboard"
     },
@@ -406,7 +404,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.league_cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 31.55,
+      "elapsed_ms": 94.91,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.league_cup/scoreboard"
     },
@@ -415,7 +413,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/kor.1/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 33.75,
+      "elapsed_ms": 63.31,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/kor.1/scoreboard"
     },
@@ -424,7 +422,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/kor.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 41.24,
+      "elapsed_ms": 58.04,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/kor.2/scoreboard"
     },
@@ -433,7 +431,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/kor.cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 23.84,
+      "elapsed_ms": 78.93,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/kor.cup/scoreboard"
     },
@@ -442,7 +440,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/kor.fa_cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 25.43,
+      "elapsed_ms": 69.4,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/kor.fa_cup/scoreboard"
     },
@@ -451,7 +449,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mas.1/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 30.0,
+      "elapsed_ms": 90.29,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/mas.1/scoreboard"
     },
@@ -460,7 +458,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mas.cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 36.83,
+      "elapsed_ms": 57.35,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/mas.cup/scoreboard"
     },
@@ -469,7 +467,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mas.fa_cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 40.75,
+      "elapsed_ms": 56.72,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/mas.fa_cup/scoreboard"
     },
@@ -478,7 +476,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 12.78,
+      "elapsed_ms": 35.97,
       "attempts": 1,
       "error": null
     },
@@ -487,7 +485,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 30.99,
+      "elapsed_ms": 69.92,
       "attempts": 1,
       "error": null
     },
@@ -496,7 +494,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/mys.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 44.98,
+      "elapsed_ms": 56.42,
       "attempts": 1,
       "error": null
     },
@@ -505,7 +503,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 22.77,
+      "elapsed_ms": 21.41,
       "attempts": 1,
       "error": null
     },
@@ -514,7 +512,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 25.63,
+      "elapsed_ms": 36.69,
       "attempts": 1,
       "error": null
     },
@@ -523,7 +521,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 23.44,
+      "elapsed_ms": 36.14,
       "attempts": 1,
       "error": null
     },
@@ -532,7 +530,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 49.47,
+      "elapsed_ms": 59.56,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/por.2/scoreboard"
     },
@@ -541,7 +539,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/saud.1/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 29.87,
+      "elapsed_ms": 63.94,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/saud.1/scoreboard"
     },
@@ -550,7 +548,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sgp.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 81.13,
+      "elapsed_ms": 56.42,
       "attempts": 1,
       "error": null
     },
@@ -559,7 +557,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tha.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 42.83,
+      "elapsed_ms": 96.28,
       "attempts": 1,
       "error": null
     },
@@ -568,7 +566,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tha.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 30.68,
+      "elapsed_ms": 66.69,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/tha.2/scoreboard"
     },
@@ -577,7 +575,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tha.fa_cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 25.79,
+      "elapsed_ms": 59.95,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/tha.fa_cup/scoreboard"
     },
@@ -586,7 +584,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tha.league_cup/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 48.7,
+      "elapsed_ms": 57.06,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/tha.league_cup/scoreboard"
     },
@@ -595,7 +593,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 43.47,
+      "elapsed_ms": 19.86,
       "attempts": 1,
       "error": null
     },
@@ -604,7 +602,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.2/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 30.0,
+      "elapsed_ms": 65.55,
       "attempts": 1,
       "error": null
     },
@@ -613,7 +611,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 13.61,
+      "elapsed_ms": 8.34,
       "attempts": 1,
       "error": null
     },
@@ -622,7 +620,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 11.49,
+      "elapsed_ms": 59.27,
       "attempts": 1,
       "error": null
     },
@@ -631,7 +629,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 41.48,
+      "elapsed_ms": 66.93,
       "attempts": 1,
       "error": null
     },
@@ -640,7 +638,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 16.17,
+      "elapsed_ms": 8.11,
       "attempts": 1,
       "error": null
     },
@@ -649,7 +647,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard",
       "ok": false,
       "http_status": 400,
-      "elapsed_ms": 39.32,
+      "elapsed_ms": 61.0,
       "attempts": 1,
       "error": "HTTP 400 from https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard"
     }
