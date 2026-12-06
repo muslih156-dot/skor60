@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-06",
-  "last_updated_utc": "2026-12-06T18:55:55Z",
+  "last_updated_utc": "2026-12-06T19:01:15Z",
   "total_records": 14,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T18:55:55Z",
+      "updated_at": "2026-12-06T19:01:15Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -99,6 +99,15 @@
           "score": "0-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-06T19:01:15Z",
+          "timestamp_wita": "2026-12-07T02:01:15.365654+07:00",
+          "clock": "71'",
+          "minute": 71,
+          "score": "0-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -112,9 +121,20 @@
           "text": "Goal! Getafe 0, Valencia 1. Pepelu (Valencia) converts the penalty with a right footed shot to the high centre of the goal.",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 68,
+          "clock_display": "68'",
+          "period": 2,
+          "team": "Valencia",
+          "scorer": "Arnaut Danjuma",
+          "type": "Goal",
+          "text": "Goal! Getafe 0, Valencia 2. Arnaut Danjuma (Valencia) right footed shot from the centre of the box to the bottom right corner. Assisted by Javi Guerra.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-1",
+      "current_score": "0-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -127,11 +147,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T18:55:55Z",
+      "updated_at": "2026-12-06T19:01:15Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401882782 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401882782 masih berstatus Second Half (Skor saat ini: 0-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -182,7 +202,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T18:55:55Z",
+      "updated_at": "2026-12-06T19:01:15Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -237,7 +257,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-06T18:51:01Z",
-      "updated_at": "2026-12-06T18:55:55Z",
+      "updated_at": "2026-12-06T19:01:15Z",
       "last_verified_at": "2026-12-06T18:51:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -294,35 +314,53 @@
           "score": "2-0",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-06T19:01:15Z",
+          "timestamp_wita": "2026-12-07T02:01:15.397158+07:00",
+          "clock": "90'",
+          "minute": 90,
+          "score": "3-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 64,
           "clock_display": "64'",
-          "period": 0,
-          "team_id": "21300",
+          "period": 2,
+          "team": "Charlotte FC",
           "scorer": "Allan Saint-Maximin",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Goal! Charlotte FC 1, FC Cincinnati 0. Allan Saint-Maximin (Charlotte FC) right footed shot from the centre of the box to the bottom right corner. Assisted by Liel Abada following a fast break.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         },
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 0,
-          "team_id": "21300",
+          "period": 2,
+          "team": "Charlotte FC",
           "scorer": "Rodolfo Aloko",
-          "type": "Goal - Volley",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "type": "Goal",
+          "text": "Goal! Charlotte FC 2, FC Cincinnati 0. Rodolfo Aloko (Charlotte FC) left footed shot from very close range to the high centre of the goal. Assisted by Morrison Agyemang with a headed pass following a set piece situation.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 89,
+          "clock_display": "89'",
+          "period": 2,
+          "team": "Charlotte FC",
+          "scorer": "Pep Biel",
+          "type": "Goal",
+          "text": "Goal! Charlotte FC 3, FC Cincinnati 0. Pep Biel (Charlotte FC) left footed shot from outside the box to the top left corner. Assisted by Allan Saint-Maximin.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "2-0",
+      "current_score": "3-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -335,11 +373,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-06T18:31:10Z",
-      "updated_at": "2026-12-06T18:55:55Z",
+      "updated_at": "2026-12-06T19:01:15Z",
       "last_verified_at": "2026-12-06T18:31:10Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401937455 masih berstatus Second Half (Skor saat ini: 2-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401937455 masih berstatus Second Half (Skor saat ini: 3-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
