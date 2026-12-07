@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-07T19:51:01Z",
+  "last_updated_utc": "2026-12-07T19:55:59Z",
   "total_records": 496,
   "matches": [
     {
@@ -52,7 +52,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-07T19:40:52Z",
-      "updated_at": "2026-12-07T19:51:01Z",
+      "updated_at": "2026-12-07T19:55:59Z",
       "last_verified_at": "2026-12-07T19:40:52Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -91,10 +91,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-07T19:55:59Z",
+          "timestamp_wita": "2026-12-08T02:55:59.527500+07:00",
+          "clock": "82'",
+          "minute": 82,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 77,
+          "clock_display": "77'",
+          "period": 2,
+          "team": "Esteghlal FC",
+          "scorer": "Jasir Asani",
+          "type": "Goal",
+          "text": "Goal! Esteghlal FC 1, Neftchi 0. Jasir Asani (Esteghlal FC) right footed shot from the centre of the box to the centre of the goal.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -107,11 +128,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-07T19:35:48Z",
-      "updated_at": "2026-12-07T19:51:01Z",
+      "updated_at": "2026-12-07T19:55:59Z",
       "last_verified_at": "2026-12-07T19:35:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401912590 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401912590 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -10511,7 +10532,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-07T19:51:01Z",
+      "updated_at": "2026-12-07T19:55:59Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
