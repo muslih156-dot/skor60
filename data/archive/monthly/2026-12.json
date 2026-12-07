@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-07T16:05:57Z",
+  "last_updated_utc": "2026-12-07T16:11:07Z",
   "total_records": 73,
   "matches": [
     {
@@ -70,6 +70,30 @@
           "is_penalty": true,
           "time_approximate": false,
           "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 99,
+          "clock_display": "99'",
+          "period": 0,
+          "team_id": "5377",
+          "scorer": "Riquelme Henrique",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 100,
+          "clock_display": "100'",
+          "period": 0,
+          "team_id": "16218",
+          "scorer": "Diego Perillo",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-0",
@@ -85,7 +109,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-07T15:20:59Z",
-      "updated_at": "2026-12-07T16:05:57Z",
+      "updated_at": "2026-12-07T16:11:06Z",
       "last_verified_at": "2026-12-07T15:20:59Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
