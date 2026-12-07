@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-07T20:35:55Z",
+  "last_updated_utc": "2026-12-07T20:41:00Z",
   "total_records": 497,
   "matches": [
     {
@@ -51,13 +51,14 @@
         {
           "minute": 70,
           "clock_display": "70'",
-          "period": 2,
-          "team": "Jong AZ",
+          "period": 0,
+          "team_id": "18748",
           "scorer": "Yoël Van Den Ban",
           "type": "Goal",
-          "text": "Yoël Van Den Ban (Jong AZ) Goal at 70'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -73,7 +74,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-07T20:20:59Z",
-      "updated_at": "2026-12-07T20:35:55Z",
+      "updated_at": "2026-12-07T20:41:00Z",
       "last_verified_at": "2026-12-07T20:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -10667,7 +10668,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-07T20:35:55Z",
+      "updated_at": "2026-12-07T20:41:00Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
