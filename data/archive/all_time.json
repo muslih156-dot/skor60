@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-07T15:50:57Z",
+  "last_updated_utc": "2026-12-07T15:55:53Z",
   "total_records": 494,
   "matches": [
     {
@@ -36,12 +36,21 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-07T15:55:53Z",
+          "timestamp_wita": "2026-12-07T22:55:53.768627+07:00",
+          "clock": "97'",
+          "minute": 97,
+          "score": "0-0",
+          "match_status": "Penalties",
+          "note": "STATUS UPDATE"
         }
       ],
       "goal_events": [],
       "current_score": "0-0",
       "final_score": null,
-      "match_status": "Second Half",
+      "match_status": "Penalties",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -52,11 +61,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-07T15:20:59Z",
-      "updated_at": "2026-12-07T15:50:57Z",
+      "updated_at": "2026-12-07T15:55:53Z",
       "last_verified_at": "2026-12-07T15:20:59Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401937010 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401937010 masih berstatus Penalties (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -10334,7 +10343,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-07T15:50:57Z",
+      "updated_at": "2026-12-07T15:55:53Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
