@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-07T16:01:26Z",
+  "last_updated_utc": "2026-12-07T16:05:57Z",
   "total_records": 73,
   "matches": [
     {
@@ -46,7 +46,32 @@
           "note": "STATUS UPDATE"
         }
       ],
-      "goal_events": [],
+      "goal_events": [
+        {
+          "minute": 93,
+          "clock_display": "93'",
+          "period": 0,
+          "team_id": "5377",
+          "scorer": "Lucca Caramico",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 94,
+          "clock_display": "94'",
+          "period": 0,
+          "team_id": "16218",
+          "scorer": "Tommaso Casagrande",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        }
+      ],
       "current_score": "0-0",
       "final_score": null,
       "match_status": "Penalties",
@@ -60,7 +85,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-07T15:20:59Z",
-      "updated_at": "2026-12-07T16:01:26Z",
+      "updated_at": "2026-12-07T16:05:57Z",
       "last_verified_at": "2026-12-07T15:20:59Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
