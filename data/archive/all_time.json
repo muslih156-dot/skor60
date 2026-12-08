@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-08T00:46:01Z",
+  "last_updated_utc": "2026-12-08T00:51:04Z",
   "total_records": 498,
   "matches": [
     {
@@ -36,23 +36,42 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-08T00:51:03Z",
+          "timestamp_wita": "2026-12-08T07:51:03.966379+07:00",
+          "clock": "89'",
+          "minute": 89,
+          "score": "0-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 83,
           "clock_display": "83'",
-          "period": 0,
-          "team_id": "6051",
+          "period": 2,
+          "team": "Real Potosí",
           "scorer": "Jorge Hugo Rojas",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Jorge Hugo Rojas (Real Potosí) Goal at 83'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 86,
+          "clock_display": "86'",
+          "period": 2,
+          "team": "Real Potosí",
+          "scorer": "Jeferson Rivas",
+          "type": "Goal",
+          "text": "Jeferson Rivas (Real Potosí) Goal at 86'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-0",
+      "current_score": "0-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -65,11 +84,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-08T00:25:53Z",
-      "updated_at": "2026-12-08T00:46:01Z",
+      "updated_at": "2026-12-08T00:51:03Z",
       "last_verified_at": "2026-12-08T00:25:53Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401936941 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401936941 masih berstatus Second Half (Skor saat ini: 0-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -10744,7 +10763,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-08T00:46:01Z",
+      "updated_at": "2026-12-08T00:51:04Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
