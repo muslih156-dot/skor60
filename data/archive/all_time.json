@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-08T00:44:29Z",
+  "last_updated_utc": "2026-12-08T00:46:01Z",
   "total_records": 498,
   "matches": [
     {
@@ -38,7 +38,20 @@
           "note": "ENTRY"
         }
       ],
-      "goal_events": [],
+      "goal_events": [
+        {
+          "minute": 83,
+          "clock_display": "83'",
+          "period": 0,
+          "team_id": "6051",
+          "scorer": "Jorge Hugo Rojas",
+          "type": "Goal",
+          "is_own_goal": false,
+          "is_penalty": false,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        }
+      ],
       "current_score": "0-0",
       "final_score": null,
       "match_status": "Second Half",
@@ -52,7 +65,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-08T00:25:53Z",
-      "updated_at": "2026-12-08T00:44:29Z",
+      "updated_at": "2026-12-08T00:46:01Z",
       "last_verified_at": "2026-12-08T00:25:53Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -10731,7 +10744,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-08T00:44:29Z",
+      "updated_at": "2026-12-08T00:46:01Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
