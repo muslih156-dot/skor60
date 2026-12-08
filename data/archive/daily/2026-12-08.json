@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-08",
-  "last_updated_utc": "2026-12-08T12:55:58Z",
+  "last_updated_utc": "2026-12-08T13:01:13Z",
   "total_records": 1,
   "matches": [
     {
@@ -53,47 +53,64 @@
           "score": "1-2",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-08T13:01:13Z",
+          "timestamp_wita": "2026-12-08T20:01:13.488433+07:00",
+          "clock": "90'+13'",
+          "minute": 90,
+          "score": "2-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 64,
           "clock_display": "64'",
-          "period": 0,
-          "team_id": "21378",
+          "period": 2,
+          "team": "Alavés",
           "scorer": "Carmen Sobrón",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Carmen Sobrón (Alavés) Goal at 64'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         },
         {
           "minute": 73,
           "clock_display": "73'",
-          "period": 0,
-          "team_id": "21372",
+          "period": 2,
+          "team": "Athletic Club",
           "scorer": "Clara Pinedo",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Clara Pinedo (Athletic Club) Goal at 73'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         },
         {
           "minute": 76,
           "clock_display": "76'",
-          "period": 0,
-          "team_id": "21378",
+          "period": 2,
+          "team": "Alavés",
           "scorer": "Laura Navajas",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Laura Navajas (Alavés) Goal at 76'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 90,
+          "clock_display": "90'+10'",
+          "period": 2,
+          "team": "Athletic Club",
+          "scorer": "Amaia Martínez",
+          "type": "Goal",
+          "text": "Amaia Martínez (Athletic Club) Goal at 90'+10'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "1-2",
+      "current_score": "2-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -106,11 +123,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-08T12:21:01Z",
-      "updated_at": "2026-12-08T12:55:57Z",
+      "updated_at": "2026-12-08T13:01:13Z",
       "last_verified_at": "2026-12-08T12:21:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401882444 masih berstatus Second Half (Skor saat ini: 1-2). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401882444 masih berstatus Second Half (Skor saat ini: 2-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     }
   ]
