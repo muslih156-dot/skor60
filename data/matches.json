@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-10T03:46:01Z",
+  "last_updated_utc": "2026-12-10T03:51:06Z",
   "total_records": 510,
   "matches": [
     {
@@ -74,7 +74,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-10T03:20:51Z",
-      "updated_at": "2026-12-10T03:46:01Z",
+      "updated_at": "2026-12-10T03:51:06Z",
       "last_verified_at": "2026-12-10T03:20:51Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -11771,7 +11771,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-10T03:46:01Z",
+      "updated_at": "2026-12-10T03:51:06Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
