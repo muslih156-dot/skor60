@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-10",
-  "last_updated_utc": "2026-12-10T19:21:00Z",
+  "last_updated_utc": "2026-12-10T19:25:59Z",
   "total_records": 5,
   "matches": [
     {
@@ -73,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-10T19:05:46Z",
-      "updated_at": "2026-12-10T19:21:00Z",
+      "updated_at": "2026-12-10T19:25:59Z",
       "last_verified_at": "2026-12-10T19:05:46Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -136,24 +136,26 @@
         {
           "minute": 70,
           "clock_display": "70'",
-          "period": 2,
-          "team": "Celta Vigo",
+          "period": 0,
+          "team_id": "85",
           "scorer": "Hugo Álvarez",
           "type": "Goal",
-          "text": "Goal! Marseille 0, Celta Vigo 1. Hugo Álvarez (Celta Vigo) right footed shot from the centre of the box to the top left corner. Assisted by Pablo Durán with a through ball.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 2,
-          "team": "Marseille",
+          "period": 0,
+          "team_id": "176",
           "scorer": "Igor Paixão",
           "type": "Penalty - Scored",
-          "text": "Goal! Marseille 1, Celta Vigo 1. Igor Paixão (Marseille) converts the penalty with a right footed shot to the bottom left corner.",
+          "is_own_goal": false,
+          "is_penalty": true,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-1",
@@ -169,7 +171,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-10T19:05:46Z",
-      "updated_at": "2026-12-10T19:21:00Z",
+      "updated_at": "2026-12-10T19:25:59Z",
       "last_verified_at": "2026-12-10T19:05:46Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -208,10 +210,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-10T19:25:59Z",
+          "timestamp_wita": "2026-12-11T02:25:59.182197+07:00",
+          "clock": "84'",
+          "minute": 84,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 82,
+          "clock_display": "82'",
+          "period": 2,
+          "team": "AZ Alkmaar",
+          "scorer": "Bendegúz Kovács",
+          "type": "Goal - Header",
+          "text": "Goal! AZ 1, Sturm Graz 0. Bendegúz Kovács (AZ) header from the left side of the six yard box to the top left corner. Assisted by Peer Koopmeiners with a cross following a corner.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -224,11 +247,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-10T19:05:46Z",
-      "updated_at": "2026-12-10T19:21:00Z",
+      "updated_at": "2026-12-10T19:25:59Z",
       "last_verified_at": "2026-12-10T19:05:46Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401915494 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401915494 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
