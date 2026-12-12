@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-12T04:56:00Z",
+  "last_updated_utc": "2026-12-12T05:01:12Z",
   "total_records": 104,
   "matches": [
     {
@@ -62,6 +62,15 @@
           "score": "1-1",
           "match_status": "Extra Time",
           "note": "STATUS UPDATE"
+        },
+        {
+          "timestamp_utc": "2026-12-12T05:01:11Z",
+          "timestamp_wita": "2026-12-12T12:01:11.855315+07:00",
+          "clock": "110'",
+          "minute": 110,
+          "score": "1-1",
+          "match_status": "Penalties",
+          "note": "STATUS UPDATE"
         }
       ],
       "goal_events": [
@@ -92,7 +101,7 @@
       ],
       "current_score": "1-1",
       "final_score": null,
-      "match_status": "Extra Time",
+      "match_status": "Penalties",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -103,11 +112,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-12T03:40:49Z",
-      "updated_at": "2026-12-12T04:56:00Z",
+      "updated_at": "2026-12-12T05:01:11Z",
       "last_verified_at": "2026-12-12T03:40:49Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401932624 masih berstatus Extra Time (Skor saat ini: 1-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401932624 masih berstatus Penalties (Skor saat ini: 1-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
