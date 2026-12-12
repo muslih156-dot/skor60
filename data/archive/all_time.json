@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-12T19:41:03Z",
+  "last_updated_utc": "2026-12-12T19:45:52Z",
   "total_records": 544,
   "matches": [
     {
@@ -98,6 +98,42 @@
           "is_penalty": true,
           "time_approximate": false,
           "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 120,
+          "clock_display": "120'",
+          "period": 0,
+          "team_id": "7084",
+          "scorer": "Malibongwe Khoza",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 120,
+          "clock_display": "120'",
+          "period": 0,
+          "team_id": "7084",
+          "scorer": "Mothobi Mvala",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 120,
+          "clock_display": "120'",
+          "period": 0,
+          "team_id": "2029",
+          "scorer": "Maurício",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-0",
@@ -113,7 +149,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-12T18:20:56Z",
-      "updated_at": "2026-12-12T19:41:03Z",
+      "updated_at": "2026-12-12T19:45:52Z",
       "last_verified_at": "2026-12-12T18:20:56Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
@@ -14813,7 +14849,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-12T19:41:03Z",
+      "updated_at": "2026-12-12T19:45:52Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
