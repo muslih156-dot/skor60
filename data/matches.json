@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-12T04:25:58Z",
+  "last_updated_utc": "2026-12-12T04:31:11Z",
   "total_records": 525,
   "matches": [
     {
@@ -54,6 +54,15 @@
           "score": "1-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-12T04:31:11Z",
+          "timestamp_wita": "2026-12-12T11:31:11.222750+07:00",
+          "clock": "94'",
+          "minute": 94,
+          "score": "1-1",
+          "match_status": "Extra Time",
+          "note": "STATUS UPDATE"
         }
       ],
       "goal_events": [
@@ -84,7 +93,7 @@
       ],
       "current_score": "1-1",
       "final_score": null,
-      "match_status": "Second Half",
+      "match_status": "Extra Time",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -95,11 +104,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-12T03:40:49Z",
-      "updated_at": "2026-12-12T04:25:58Z",
+      "updated_at": "2026-12-12T04:31:11Z",
       "last_verified_at": "2026-12-12T03:40:49Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401932624 masih berstatus Second Half (Skor saat ini: 1-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401932624 masih berstatus Extra Time (Skor saat ini: 1-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -13131,7 +13140,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-12T04:25:58Z",
+      "updated_at": "2026-12-12T04:31:11Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
