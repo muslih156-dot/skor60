@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-12",
-  "last_updated_utc": "2026-12-12T15:41:02Z",
+  "last_updated_utc": "2026-12-12T15:45:52Z",
   "total_records": 6,
   "matches": [
     {
@@ -73,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-12T15:21:00Z",
-      "updated_at": "2026-12-12T15:41:01Z",
+      "updated_at": "2026-12-12T15:45:52Z",
       "last_verified_at": "2026-12-12T15:21:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -128,7 +128,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-12T15:15:55Z",
-      "updated_at": "2026-12-12T15:41:01Z",
+      "updated_at": "2026-12-12T15:45:52Z",
       "last_verified_at": "2026-12-12T15:15:55Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
