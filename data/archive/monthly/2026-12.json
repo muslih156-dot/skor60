@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-12T14:11:06Z",
+  "last_updated_utc": "2026-12-12T14:16:03Z",
   "total_records": 107,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-12T14:01:13Z",
-      "updated_at": "2026-12-12T14:11:06Z",
+      "updated_at": "2026-12-12T14:16:03Z",
       "last_verified_at": "2026-12-12T14:01:13Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -92,7 +92,19 @@
           "note": "ENTRY"
         }
       ],
-      "goal_events": [],
+      "goal_events": [
+        {
+          "minute": 87,
+          "clock_display": "87'",
+          "period": 2,
+          "team": "Chesterfield",
+          "scorer": "Dilan Kumar Markanday",
+          "type": "Goal",
+          "text": "Dilan Kumar Markanday (Chesterfield) Goal at 87'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
       "current_score": "0-0",
       "final_score": null,
       "match_status": "Second Half",
@@ -106,7 +118,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-12T13:50:55Z",
-      "updated_at": "2026-12-12T14:11:06Z",
+      "updated_at": "2026-12-12T14:16:03Z",
       "last_verified_at": "2026-12-12T13:50:55Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
