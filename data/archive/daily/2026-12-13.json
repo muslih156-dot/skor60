@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-13",
-  "last_updated_utc": "2026-12-13T12:46:12Z",
+  "last_updated_utc": "2026-12-13T12:50:53Z",
   "total_records": 3,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-13T12:35:48Z",
-      "updated_at": "2026-12-13T12:46:11Z",
+      "updated_at": "2026-12-13T12:50:53Z",
       "last_verified_at": "2026-12-13T12:35:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -106,7 +106,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-13T12:25:47Z",
-      "updated_at": "2026-12-13T12:46:11Z",
+      "updated_at": "2026-12-13T12:50:53Z",
       "last_verified_at": "2026-12-13T12:25:47Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -160,14 +160,13 @@
         {
           "minute": 76,
           "clock_display": "76'",
-          "period": 0,
-          "team_id": "21372",
+          "period": 2,
+          "team": "Athletic Club",
           "scorer": "Nerea Benito",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Nerea Benito (Athletic Club) Goal at 76'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
       "current_score": "0-1",
@@ -183,7 +182,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-13T12:20:54Z",
-      "updated_at": "2026-12-13T12:46:11Z",
+      "updated_at": "2026-12-13T12:50:53Z",
       "last_verified_at": "2026-12-13T12:20:54Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
