@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-13T15:45:59Z",
+  "last_updated_utc": "2026-12-13T15:51:01Z",
   "total_records": 137,
   "matches": [
     {
@@ -35,10 +35,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-13T15:51:00Z",
+          "timestamp_wita": "2026-12-13T22:51:00.827242+07:00",
+          "clock": "89'",
+          "minute": 89,
+          "score": "0-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 84,
+          "clock_display": "84'",
+          "period": 2,
+          "team": "Lewes",
+          "scorer": "Olivia Johnson",
+          "type": "Goal",
+          "text": "Olivia Johnson (Lewes) Goal at 84'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "0-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -51,11 +72,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-13T15:25:43Z",
-      "updated_at": "2026-12-13T15:45:59Z",
+      "updated_at": "2026-12-13T15:51:00Z",
       "last_verified_at": "2026-12-13T15:25:43Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401934700 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401934700 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -128,7 +149,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-13T15:20:58Z",
-      "updated_at": "2026-12-13T15:45:59Z",
+      "updated_at": "2026-12-13T15:51:01Z",
       "last_verified_at": "2026-12-13T15:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -176,6 +197,15 @@
           "score": "1-0",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-13T15:51:01Z",
+          "timestamp_wita": "2026-12-13T22:51:01.198115+07:00",
+          "clock": "90'+2'",
+          "minute": 90,
+          "score": "2-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -189,9 +219,20 @@
           "text": "Goal! Lorient 1, Lille 0. Noah Mbamba (Lorient) right footed shot from outside the box to the bottom left corner. Assisted by Aiyegun Tosin.",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 90,
+          "clock_display": "90'",
+          "period": 2,
+          "team": "Lorient",
+          "scorer": "Gabin Bernardeau",
+          "type": "Penalty - Scored",
+          "text": "Goal! Lorient 2, Lille 0. Gabin Bernardeau (Lorient) converts the penalty with a left footed shot to the bottom right corner.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "1-0",
+      "current_score": "2-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -204,11 +245,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-13T15:20:58Z",
-      "updated_at": "2026-12-13T15:45:59Z",
+      "updated_at": "2026-12-13T15:51:01Z",
       "last_verified_at": "2026-12-13T15:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401876372 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401876372 masih berstatus Second Half (Skor saat ini: 2-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
