@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-12",
-  "last_updated_utc": "2026-12-13T00:45:53Z",
+  "last_updated_utc": "2026-12-13T00:50:49Z",
   "total_records": 23,
   "matches": [
     {
@@ -80,36 +80,70 @@
           "score": "0-0",
           "match_status": "Extra Time",
           "note": "STATUS UPDATE"
+        },
+        {
+          "timestamp_utc": "2026-12-13T00:50:49Z",
+          "timestamp_wita": "2026-12-13T07:50:49.116807+07:00",
+          "clock": "120'",
+          "minute": 120,
+          "score": "0-0",
+          "match_status": "Penalties",
+          "note": "STATUS UPDATE"
         }
       ],
       "goal_events": [
         {
-          "minute": 77,
-          "clock_display": "77'",
-          "period": 2,
-          "team": "River Plate",
-          "scorer": "Thiago Almada",
-          "type": "Goal",
-          "text": "Goal! Rosario Central 0, River Plate 1. Thiago Almada (River Plate) right footed shot from outside the box to the top right corner. Assisted by Lucas Beltrán.",
+          "minute": 120,
+          "clock_display": "120'",
+          "period": 0,
+          "team_id": "16",
+          "scorer": "Ángel Correa",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
-          "observed_at_utc": "2026-12-12T23:46:01Z",
-          "observed_at_wita": "2026-12-13T06:46:01.212869+07:00",
-          "minute": 85,
-          "clock_display": "85'",
-          "previous_score": "0-1",
-          "score_after": "0-0",
-          "team": "UNKNOWN_FROM_SNAPSHOT_DIFF",
-          "time_approximate": true,
-          "note": "GOAL EVENT TIME APPROXIMATE",
-          "source": "SCORE_SNAPSHOT_DIFFERENCE"
+          "minute": 120,
+          "clock_display": "120'",
+          "period": 0,
+          "team_id": "17",
+          "scorer": "Gastón Ávila",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 120,
+          "clock_display": "120'",
+          "period": 0,
+          "team_id": "16",
+          "scorer": "Lucas Beltrán",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 120,
+          "clock_display": "120'",
+          "period": 0,
+          "team_id": "16",
+          "scorer": "Nicolás Otamendi",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-0",
       "final_score": null,
-      "match_status": "Extra Time",
+      "match_status": "Penalties",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -120,11 +154,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-12T23:25:47Z",
-      "updated_at": "2026-12-13T00:45:53Z",
+      "updated_at": "2026-12-13T00:50:49Z",
       "last_verified_at": "2026-12-12T23:25:47Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401938808 masih berstatus Extra Time (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401938808 masih berstatus Penalties (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
