@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-15T19:41:04Z",
+  "last_updated_utc": "2026-12-15T19:46:03Z",
   "total_records": 148,
   "matches": [
     {
@@ -50,13 +50,14 @@
         {
           "minute": 81,
           "clock_display": "81'",
-          "period": 2,
-          "team": "CE Europa",
+          "period": 0,
+          "team_id": "21290",
           "scorer": "Khalid Noureddine",
           "type": "Goal - Header",
-          "text": "Goal! CE Europa 1, Malaga 0. Khalid Noureddine (CE Europa) header from very close range to the bottom right corner. Assisted by Joan Mascaró with a cross following a corner.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -72,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-15T19:20:49Z",
-      "updated_at": "2026-12-15T19:41:04Z",
+      "updated_at": "2026-12-15T19:46:03Z",
       "last_verified_at": "2026-12-15T19:20:49Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
