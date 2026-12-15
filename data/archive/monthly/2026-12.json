@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-15T02:35:57Z",
+  "last_updated_utc": "2026-12-15T02:40:54Z",
   "total_records": 146,
   "matches": [
     {
@@ -44,6 +44,15 @@
           "score": "1-0",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-15T02:40:54Z",
+          "timestamp_wita": "2026-12-15T09:40:54.524269+07:00",
+          "clock": "75'",
+          "minute": 75,
+          "score": "2-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -57,9 +66,20 @@
           "text": "Nancy Antonio (América) Goal at 67'",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 74,
+          "clock_display": "74'",
+          "period": 2,
+          "team": "América",
+          "scorer": "Geyse",
+          "type": "Goal",
+          "text": "Geyse (América) Goal at 74'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "1-0",
+      "current_score": "2-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -72,11 +92,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-15T02:25:52Z",
-      "updated_at": "2026-12-15T02:35:57Z",
+      "updated_at": "2026-12-15T02:40:54Z",
       "last_verified_at": "2026-12-15T02:25:52Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401932075 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401932075 masih berstatus Second Half (Skor saat ini: 2-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
