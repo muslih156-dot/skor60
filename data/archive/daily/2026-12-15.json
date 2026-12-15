@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-15",
-  "last_updated_utc": "2026-12-15T21:20:49Z",
+  "last_updated_utc": "2026-12-15T21:25:58Z",
   "total_records": 4,
   "matches": [
     {
@@ -73,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-15T21:05:58Z",
-      "updated_at": "2026-12-15T21:20:49Z",
+      "updated_at": "2026-12-15T21:25:57Z",
       "last_verified_at": "2026-12-15T21:05:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -127,13 +127,14 @@
         {
           "minute": 75,
           "clock_display": "75'",
-          "period": 2,
-          "team": "Dunfermline Athletic",
+          "period": 0,
+          "team_id": "265",
           "scorer": "Oliver Shaw",
           "type": "Goal",
-          "text": "Oliver Shaw (Dunfermline Athletic) Goal at 75'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -149,7 +150,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-15T21:05:58Z",
-      "updated_at": "2026-12-15T21:20:49Z",
+      "updated_at": "2026-12-15T21:25:57Z",
       "last_verified_at": "2026-12-15T21:05:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
