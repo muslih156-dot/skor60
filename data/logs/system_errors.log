@@ -4741,3 +4741,9 @@
 2026-12-15 16:20:53,875 [ERROR] Attempt 1/3 exception on https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.2/scoreboard: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-15 16:20:55,412 [ERROR] Attempt 2/3 exception on https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.2/scoreboard: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-15 16:20:58,443 [ERROR] Attempt 3/3 exception on https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.2/scoreboard: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-15 09:25:44,452 [WARNING] Attempt 1/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard
+2026-12-15 09:25:45,952 [WARNING] Attempt 2/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard
+2026-12-15 09:25:48,953 [WARNING] Attempt 3/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard
+2026-12-15 09:25:48,953 [WARNING] Attempt 1/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard
+2026-12-15 09:25:50,453 [WARNING] Attempt 2/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard
+2026-12-15 09:25:53,453 [WARNING] Attempt 3/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard
