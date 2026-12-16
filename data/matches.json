@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-16T21:25:55Z",
+  "last_updated_utc": "2026-12-16T21:31:12Z",
   "total_records": 581,
   "matches": [
     {
@@ -36,10 +36,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-16T21:31:12Z",
+          "timestamp_wita": "2026-12-17T04:31:12.496399+07:00",
+          "clock": "71'",
+          "minute": 71,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 67,
+          "clock_display": "67'",
+          "period": 2,
+          "team": "Mirandés",
+          "scorer": "Raúl Martínez Moreno",
+          "type": "Goal - Volley",
+          "text": "Goal! Mirandes 1, Deportivo de A Coruña 0. Raúl Martínez (Mirandes) right footed shot from the left side of the six yard box to the centre of the goal following a corner.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -52,11 +73,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T21:21:03Z",
-      "updated_at": "2026-12-16T21:25:55Z",
+      "updated_at": "2026-12-16T21:31:12Z",
       "last_verified_at": "2026-12-16T21:21:03Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401938084 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401938084 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -91,10 +112,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-16T21:31:12Z",
+          "timestamp_wita": "2026-12-17T04:31:12.430604+07:00",
+          "clock": "72'",
+          "minute": 72,
+          "score": "0-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 68,
+          "clock_display": "68'",
+          "period": 2,
+          "team": "Paris FC",
+          "scorer": "Anaële Le Moguédec",
+          "type": "Goal",
+          "text": "Goal! Servette Women 0, Paris FC Féminines 1. Anaële Le Moguédec (Paris FC Féminines) right footed shot from the centre of the box to the bottom right corner.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "0-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -107,11 +149,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T21:21:03Z",
-      "updated_at": "2026-12-16T21:25:55Z",
+      "updated_at": "2026-12-16T21:31:12Z",
       "last_verified_at": "2026-12-16T21:21:03Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401916965 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401916965 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -18304,7 +18346,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-16T21:25:55Z",
+      "updated_at": "2026-12-16T21:31:12Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
