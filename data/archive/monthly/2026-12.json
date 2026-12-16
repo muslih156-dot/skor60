@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-16T20:55:58Z",
+  "last_updated_utc": "2026-12-16T21:01:23Z",
   "total_records": 158,
   "matches": [
     {
@@ -58,6 +58,90 @@
           "is_penalty": true,
           "time_approximate": false,
           "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 92,
+          "clock_display": "92'",
+          "period": 0,
+          "team_id": "21076",
+          "scorer": "Kathleen Mcgovern",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 93,
+          "clock_display": "93'",
+          "period": 0,
+          "team_id": "20061",
+          "scorer": "Elisabeth Terland",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 94,
+          "clock_display": "94'",
+          "period": 0,
+          "team_id": "20061",
+          "scorer": "Julia Zigiotti Olme",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 95,
+          "clock_display": "95'",
+          "period": 0,
+          "team_id": "21076",
+          "scorer": "Katie Bradley",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 96,
+          "clock_display": "96'",
+          "period": 0,
+          "team_id": "20061",
+          "scorer": "Rebeca Bernal",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 96,
+          "clock_display": "96'",
+          "period": 0,
+          "team_id": "21076",
+          "scorer": "Jordan Nobbs",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 97,
+          "clock_display": "97'",
+          "period": 0,
+          "team_id": "20061",
+          "scorer": "Mared Griffiths",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-0",
@@ -73,7 +157,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:55:58Z",
+      "updated_at": "2026-12-16T21:01:23Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
@@ -248,7 +332,68 @@
           "note": "STATUS UPDATE"
         }
       ],
-      "goal_events": [],
+      "goal_events": [
+        {
+          "minute": 91,
+          "clock_display": "91'",
+          "period": 0,
+          "team_id": "21053",
+          "scorer": "Elena Linari",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 92,
+          "clock_display": "92'",
+          "period": 0,
+          "team_id": "19974",
+          "scorer": "Rio Hardy",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 92,
+          "clock_display": "92'",
+          "period": 0,
+          "team_id": "21053",
+          "scorer": "Isobel Goodwin",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 93,
+          "clock_display": "93'",
+          "period": 0,
+          "team_id": "19974",
+          "scorer": "Lotta Lindström",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 95,
+          "clock_display": "95'",
+          "period": 0,
+          "team_id": "21053",
+          "scorer": "Delphine Cascarino",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        }
+      ],
       "current_score": "0-0",
       "final_score": null,
       "match_status": "Penalties",
@@ -262,7 +407,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:55:58Z",
+      "updated_at": "2026-12-16T21:01:23Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
