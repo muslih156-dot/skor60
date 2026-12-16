@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-16T20:45:55Z",
+  "last_updated_utc": "2026-12-16T20:51:00Z",
   "total_records": 579,
   "matches": [
     {
@@ -36,12 +36,21 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-16T20:51:00Z",
+          "timestamp_wita": "2026-12-17T03:51:00.778479+07:00",
+          "clock": "94'",
+          "minute": 94,
+          "score": "0-0",
+          "match_status": "Penalties",
+          "note": "STATUS UPDATE"
         }
       ],
       "goal_events": [],
       "current_score": "0-0",
       "final_score": null,
-      "match_status": "Second Half",
+      "match_status": "Penalties",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -52,11 +61,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:45:55Z",
+      "updated_at": "2026-12-16T20:51:00Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401923382 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401923382 masih berstatus Penalties (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -109,6 +118,15 @@
           "score": "0-2",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-16T20:51:00Z",
+          "timestamp_wita": "2026-12-17T03:51:00.775883+07:00",
+          "clock": "90'+2'",
+          "minute": 90,
+          "score": "0-3",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -133,9 +151,20 @@
           "text": "Lizzie Waldie (Charlton Athletic) Goal at 85'",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 87,
+          "clock_display": "87'",
+          "period": 2,
+          "team": "Charlton Athletic",
+          "scorer": "Carla Humphrey",
+          "type": "Goal",
+          "text": "Carla Humphrey (Charlton Athletic) Goal at 87'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-2",
+      "current_score": "0-3",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -148,11 +177,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:45:55Z",
+      "updated_at": "2026-12-16T20:51:00Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401923299 masih berstatus Second Half (Skor saat ini: 0-2). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401923299 masih berstatus Second Half (Skor saat ini: 0-3). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -187,12 +216,21 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-16T20:51:00Z",
+          "timestamp_wita": "2026-12-17T03:51:00.777878+07:00",
+          "clock": "94'",
+          "minute": 94,
+          "score": "0-0",
+          "match_status": "Penalties",
+          "note": "STATUS UPDATE"
         }
       ],
       "goal_events": [],
       "current_score": "0-0",
       "final_score": null,
-      "match_status": "Second Half",
+      "match_status": "Penalties",
       "settlement_status": "PENDING",
       "result": "PENDING",
       "profit": 0,
@@ -203,11 +241,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:45:55Z",
+      "updated_at": "2026-12-16T20:51:00Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401923283 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401923283 masih berstatus Penalties (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -17959,7 +17997,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-16T20:45:55Z",
+      "updated_at": "2026-12-16T20:51:00Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
