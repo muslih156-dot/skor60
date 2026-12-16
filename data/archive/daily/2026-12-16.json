@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-16",
-  "last_updated_utc": "2026-12-16T20:41:00Z",
+  "last_updated_utc": "2026-12-16T20:45:55Z",
   "total_records": 8,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:41:00Z",
+      "updated_at": "2026-12-16T20:45:55Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -99,23 +99,42 @@
           "score": "0-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-16T20:45:55Z",
+          "timestamp_wita": "2026-12-17T03:45:55.661500+07:00",
+          "clock": "87'",
+          "minute": 87,
+          "score": "0-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 0,
-          "team_id": "21035",
+          "period": 2,
+          "team": "Charlton Athletic",
           "scorer": "Ellie Mason",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Ellie Mason (Charlton Athletic) Goal at 74'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 85,
+          "clock_display": "85'",
+          "period": 2,
+          "team": "Charlton Athletic",
+          "scorer": "Lizzie Waldie",
+          "type": "Goal",
+          "text": "Lizzie Waldie (Charlton Athletic) Goal at 85'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-1",
+      "current_score": "0-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -128,11 +147,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:41:00Z",
+      "updated_at": "2026-12-16T20:45:55Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401923299 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401923299 masih berstatus Second Half (Skor saat ini: 0-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -183,7 +202,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:41:00Z",
+      "updated_at": "2026-12-16T20:45:55Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
