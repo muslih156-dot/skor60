@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-16T20:51:00Z",
+  "last_updated_utc": "2026-12-16T20:55:58Z",
   "total_records": 579,
   "matches": [
     {
@@ -47,7 +47,20 @@
           "note": "STATUS UPDATE"
         }
       ],
-      "goal_events": [],
+      "goal_events": [
+        {
+          "minute": 91,
+          "clock_display": "91'",
+          "period": 0,
+          "team_id": "20061",
+          "scorer": "Maya Le Tissier",
+          "type": "Penalty - Scored",
+          "is_own_goal": false,
+          "is_penalty": true,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
+        }
+      ],
       "current_score": "0-0",
       "final_score": null,
       "match_status": "Penalties",
@@ -61,7 +74,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:51:00Z",
+      "updated_at": "2026-12-16T20:55:58Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
@@ -127,6 +140,15 @@
           "score": "0-3",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-16T20:55:58Z",
+          "timestamp_wita": "2026-12-17T03:55:58.567178+07:00",
+          "clock": "Final",
+          "minute": null,
+          "score": "0-3",
+          "match_status": "Final",
+          "note": "MATCH FINISHED"
         }
       ],
       "goal_events": [
@@ -165,23 +187,23 @@
         }
       ],
       "current_score": "0-3",
-      "final_score": null,
-      "match_status": "Second Half",
-      "settlement_status": "PENDING",
-      "result": "PENDING",
-      "profit": 0,
-      "roi_contribution": 0.0,
-      "simulated_profit": 0,
-      "simulated_roi_contribution": 0.0,
-      "actual_profit": 0,
-      "actual_roi_contribution": 0.0,
+      "final_score": "0-3",
+      "match_status": "Final",
+      "settlement_status": "SETTLED",
+      "result": "WIN",
+      "profit": 31000,
+      "roi_contribution": 62.0,
+      "simulated_profit": 40000,
+      "simulated_roi_contribution": 80.0,
+      "actual_profit": 31000,
+      "actual_roi_contribution": 62.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:51:00Z",
-      "last_verified_at": "2026-12-16T20:20:57Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "updated_at": "2026-12-16T20:55:58Z",
+      "last_verified_at": "2026-12-16T20:55:58Z",
+      "verification_status": "VERIFIED_OFFICIAL_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401923299 masih berstatus Second Half (Skor saat ini: 0-3). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401923299 masuk pada menit 63' dengan skor 0-0. Status resmi mencapai Final dengan skor akhir waktu normal 0-3. Minimal 1 gol tercipta setelah waktu entry sehingga dinyatakan WIN.",
       "audit_passed": true
     },
     {
@@ -241,7 +263,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T20:20:57Z",
-      "updated_at": "2026-12-16T20:51:00Z",
+      "updated_at": "2026-12-16T20:55:58Z",
       "last_verified_at": "2026-12-16T20:20:57Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
@@ -17997,7 +18019,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-16T20:51:00Z",
+      "updated_at": "2026-12-16T20:55:58Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
