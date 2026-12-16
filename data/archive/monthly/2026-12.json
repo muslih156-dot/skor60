@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-16T16:06:01Z",
+  "last_updated_utc": "2026-12-16T16:10:53Z",
   "total_records": 154,
   "matches": [
     {
@@ -60,7 +60,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-16T15:20:54Z",
-      "updated_at": "2026-12-16T16:06:01Z",
+      "updated_at": "2026-12-16T16:10:53Z",
       "last_verified_at": "2026-12-16T15:20:54Z",
       "verification_status": "AWAITING_REGULATION_CONFIRMATION",
       "revision_history": [],
