@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-17T21:45:57Z",
+  "last_updated_utc": "2026-12-17T21:51:04Z",
   "total_records": 586,
   "matches": [
     {
@@ -51,13 +51,14 @@
         {
           "minute": 81,
           "clock_display": "81'",
-          "period": 2,
-          "team": "Jablonec",
+          "period": 0,
+          "team_id": "7922",
           "scorer": "Richard Sedlacek",
           "type": "Goal",
-          "text": "Goal! Jablonec 1, Iberia 1999 0. Richard Sedlácek (Jablonec) right footed shot from outside the box to the bottom right corner following a corner.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -73,7 +74,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-17T21:25:46Z",
-      "updated_at": "2026-12-17T21:45:57Z",
+      "updated_at": "2026-12-17T21:51:04Z",
       "last_verified_at": "2026-12-17T21:25:46Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -128,7 +129,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-17T21:20:57Z",
-      "updated_at": "2026-12-17T21:45:57Z",
+      "updated_at": "2026-12-17T21:51:04Z",
       "last_verified_at": "2026-12-17T21:20:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -183,7 +184,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-17T21:20:57Z",
-      "updated_at": "2026-12-17T21:45:57Z",
+      "updated_at": "2026-12-17T21:51:04Z",
       "last_verified_at": "2026-12-17T21:20:57Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -18780,7 +18781,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-17T21:45:57Z",
+      "updated_at": "2026-12-17T21:51:04Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
