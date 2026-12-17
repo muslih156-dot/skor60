@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-17T20:41:16Z",
+  "last_updated_utc": "2026-12-17T20:45:58Z",
   "total_records": 162,
   "matches": [
     {
@@ -59,13 +59,26 @@
         {
           "minute": 69,
           "clock_display": "69'",
-          "period": 2,
-          "team": "FC Porto",
+          "period": 0,
+          "team_id": "437",
           "scorer": "Samu Aghehowa",
           "type": "Goal",
-          "text": "Samu Aghehowa (FC Porto) Goal at 69'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 79,
+          "clock_display": "79'",
+          "period": 0,
+          "team_id": "437",
+          "scorer": "Samu Aghehowa",
+          "type": "Goal",
+          "is_own_goal": false,
+          "is_penalty": false,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-2",
@@ -81,7 +94,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-17T20:21:17Z",
-      "updated_at": "2026-12-17T20:41:16Z",
+      "updated_at": "2026-12-17T20:45:58Z",
       "last_verified_at": "2026-12-17T20:21:17Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
