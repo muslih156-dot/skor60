@@ -5663,3 +5663,12 @@
 2026-12-20 04:15:57,391 [WARNING] Attempt 1/3 failed: HTTP 504 from https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard
 2026-12-20 04:15:58,990 [WARNING] Attempt 2/3 failed: HTTP 504 from https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard
 2026-12-20 04:16:02,099 [WARNING] Attempt 3/3 failed: HTTP 504 from https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard
+2026-12-19 21:20:47,143 [WARNING] Attempt 1/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard
+2026-12-19 21:20:48,643 [WARNING] Attempt 2/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard
+2026-12-19 21:20:51,644 [WARNING] Attempt 3/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard
+2026-12-19 21:20:51,644 [WARNING] Attempt 1/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard
+2026-12-19 21:20:53,144 [WARNING] Attempt 2/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard
+2026-12-19 21:20:56,145 [WARNING] Attempt 3/3 failed: HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard
+2026-12-20 04:20:59,358 [WARNING] Attempt 1/3 failed: HTTP 504 from https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard
+2026-12-20 04:21:00,897 [WARNING] Attempt 2/3 failed: HTTP 504 from https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard
+2026-12-20 04:21:03,951 [WARNING] Attempt 3/3 failed: HTTP 504 from https://site.api.espn.com/apis/site/v2/sports/soccer/usa.2/scoreboard
