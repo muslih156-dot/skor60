@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-19T15:46:07Z",
+  "last_updated_utc": "2026-12-19T15:50:53Z",
   "total_records": 595,
   "matches": [
     {
@@ -51,13 +51,14 @@
         {
           "minute": 82,
           "clock_display": "82'",
-          "period": 2,
-          "team": "Sudtirol",
+          "period": 0,
+          "team_id": "11139",
           "scorer": "Rares Burnete",
           "type": "Goal",
-          "text": "Rares Burnete (Sudtirol) Goal at 82'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -73,7 +74,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T15:20:58Z",
-      "updated_at": "2026-12-19T15:46:07Z",
+      "updated_at": "2026-12-19T15:50:53Z",
       "last_verified_at": "2026-12-19T15:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -19520,7 +19521,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-19T15:46:07Z",
+      "updated_at": "2026-12-19T15:50:53Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
