@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-19",
-  "last_updated_utc": "2026-12-19T16:25:59Z",
+  "last_updated_utc": "2026-12-19T16:31:10Z",
   "total_records": 14,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-19T16:25:56Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:25:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -106,7 +106,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T16:20:59Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -161,7 +161,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T16:20:59Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -215,13 +215,14 @@
         {
           "minute": 65,
           "clock_display": "65'",
-          "period": 2,
-          "team": "Rochdale",
+          "period": 0,
+          "team_id": "303",
           "scorer": "Dajaune Brown",
           "type": "Goal",
-          "text": "Dajaune Brown (Rochdale) Goal at 65'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -237,7 +238,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T16:20:59Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -291,13 +292,14 @@
         {
           "minute": 64,
           "clock_display": "64'",
-          "period": 2,
-          "team": "Lincoln City",
+          "period": 0,
+          "team_id": "314",
           "scorer": "Recco Hackett-Fairchild",
           "type": "Goal",
-          "text": "Goal! Derby County 0, Lincoln City 1. Reeco Hackett (Lincoln City) left footed shot from very close range to the bottom left corner.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -313,7 +315,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T16:20:59Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -368,7 +370,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T16:20:59Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -423,7 +425,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T16:20:59Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -462,10 +464,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-19T16:31:10Z",
+          "timestamp_wita": "2026-12-19T23:31:10.607024+07:00",
+          "clock": "72'",
+          "minute": 72,
+          "score": "0-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 67,
+          "clock_display": "67'",
+          "period": 2,
+          "team": "Doncaster Rovers",
+          "scorer": "Leon Ayinde",
+          "type": "Goal",
+          "text": "Leon Ayinde (Doncaster Rovers) Goal at 67'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "0-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -478,11 +501,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T16:20:59Z",
-      "updated_at": "2026-12-19T16:25:59Z",
+      "updated_at": "2026-12-19T16:31:10Z",
       "last_verified_at": "2026-12-19T16:20:59Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401880050 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401880050 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
