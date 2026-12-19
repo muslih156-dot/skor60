@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-19T18:31:27Z",
+  "last_updated_utc": "2026-12-19T18:36:11Z",
   "total_records": 186,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T18:20:58Z",
-      "updated_at": "2026-12-19T18:31:27Z",
+      "updated_at": "2026-12-19T18:36:11Z",
       "last_verified_at": "2026-12-19T18:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -106,7 +106,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T18:20:58Z",
-      "updated_at": "2026-12-19T18:31:27Z",
+      "updated_at": "2026-12-19T18:36:11Z",
       "last_verified_at": "2026-12-19T18:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -160,13 +160,14 @@
         {
           "minute": 69,
           "clock_display": "69'",
-          "period": 2,
-          "team": "Nantes",
+          "period": 0,
+          "team_id": "22328",
           "scorer": "Madeline Roth",
           "type": "Penalty - Scored",
-          "text": "Madeline Roth (Nantes) Penalty - Scored at 69'",
+          "is_own_goal": false,
+          "is_penalty": true,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -182,7 +183,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T18:20:58Z",
-      "updated_at": "2026-12-19T18:31:27Z",
+      "updated_at": "2026-12-19T18:36:11Z",
       "last_verified_at": "2026-12-19T18:20:58Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -237,7 +238,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-19T18:15:50Z",
-      "updated_at": "2026-12-19T18:31:27Z",
+      "updated_at": "2026-12-19T18:36:11Z",
       "last_verified_at": "2026-12-19T18:15:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
