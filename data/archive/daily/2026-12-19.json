@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-19",
-  "last_updated_utc": "2026-12-19T07:11:03Z",
+  "last_updated_utc": "2026-12-19T07:15:53Z",
   "total_records": 2,
   "matches": [
     {
@@ -59,24 +59,26 @@
         {
           "minute": 73,
           "clock_display": "73'",
-          "period": 2,
-          "team": "Avispa Fukuoka",
+          "period": 0,
+          "team_id": "7107",
           "scorer": "Shosei Usui",
           "type": "Goal",
-          "text": "Shosei Usui (Avispa Fukuoka) Goal at 73'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 76,
           "clock_display": "76'",
-          "period": 2,
-          "team": "Shimizu S-Pulse",
+          "period": 0,
+          "team_id": "7104",
           "scorer": "Ryo Germain",
           "type": "Goal",
-          "text": "Ryo Germain (Shimizu S-Pulse) Goal at 76'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-1",
@@ -92,7 +94,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-19T06:51:03Z",
-      "updated_at": "2026-12-19T07:11:02Z",
+      "updated_at": "2026-12-19T07:15:53Z",
       "last_verified_at": "2026-12-19T06:51:03Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
