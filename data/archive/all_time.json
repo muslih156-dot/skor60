@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-20T17:56:00Z",
+  "last_updated_utc": "2026-12-20T18:01:27Z",
   "total_records": 618,
   "matches": [
     {
@@ -52,7 +52,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-20T17:55:55Z",
-      "updated_at": "2026-12-20T17:55:59Z",
+      "updated_at": "2026-12-20T18:01:27Z",
       "last_verified_at": "2026-12-20T17:55:55Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -107,7 +107,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-20T17:50:56Z",
-      "updated_at": "2026-12-20T17:55:59Z",
+      "updated_at": "2026-12-20T18:01:27Z",
       "last_verified_at": "2026-12-20T17:50:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -179,35 +179,38 @@
         {
           "minute": 64,
           "clock_display": "64'",
-          "period": 2,
-          "team": "Al Ahly",
+          "period": 0,
+          "team_id": "10207",
           "scorer": "Ahmed Koka",
           "type": "Goal",
-          "text": "Ahmed Koka (Al Ahly) Goal at 64'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 67,
           "clock_display": "67'",
-          "period": 2,
-          "team": "Raja Casablanca",
+          "period": 0,
+          "team_id": "8618",
           "scorer": "Youness Dahmani",
           "type": "Goal",
-          "text": "Youness Dahmani (Raja Casablanca) Goal at 67'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 89,
           "clock_display": "89'",
-          "period": 2,
-          "team": "Al Ahly",
+          "period": 0,
+          "team_id": "10207",
           "scorer": "Achraf Bencharki",
           "type": "Goal",
-          "text": "Achraf Bencharki (Al Ahly) Goal at 89'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "2-1",
@@ -223,7 +226,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-20T17:25:50Z",
-      "updated_at": "2026-12-20T17:55:59Z",
+      "updated_at": "2026-12-20T18:01:27Z",
       "last_verified_at": "2026-12-20T17:25:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -21463,7 +21466,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-20T17:56:00Z",
+      "updated_at": "2026-12-20T18:01:27Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
