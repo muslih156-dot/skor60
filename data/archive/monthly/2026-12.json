@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-20T18:55:58Z",
+  "last_updated_utc": "2026-12-20T19:01:10Z",
   "total_records": 201,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-20T18:50:56Z",
-      "updated_at": "2026-12-20T18:55:58Z",
+      "updated_at": "2026-12-20T19:01:10Z",
       "last_verified_at": "2026-12-20T18:50:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -105,13 +105,14 @@
         {
           "minute": 64,
           "clock_display": "64'",
-          "period": 2,
-          "team": "FC Andorra",
+          "period": 0,
+          "team_id": "20179",
           "scorer": "Lautaro De León",
           "type": "Goal",
-          "text": "Lautaro De León (FC Andorra) Goal at 64'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -127,7 +128,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-20T18:50:56Z",
-      "updated_at": "2026-12-20T18:55:58Z",
+      "updated_at": "2026-12-20T19:01:10Z",
       "last_verified_at": "2026-12-20T18:50:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -182,7 +183,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-20T18:50:56Z",
-      "updated_at": "2026-12-20T18:55:58Z",
+      "updated_at": "2026-12-20T19:01:10Z",
       "last_verified_at": "2026-12-20T18:50:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
