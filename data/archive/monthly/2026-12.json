@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-23T21:16:07Z",
+  "last_updated_utc": "2026-12-23T21:21:00Z",
   "total_records": 205,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-23T21:06:01Z",
-      "updated_at": "2026-12-23T21:16:07Z",
+      "updated_at": "2026-12-23T21:21:00Z",
       "last_verified_at": "2026-12-23T21:06:01Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -105,13 +105,14 @@
         {
           "minute": 84,
           "clock_display": "84'",
-          "period": 2,
-          "team": "Inverness Caledonian Thistle",
+          "period": 0,
+          "team_id": "253",
           "scorer": "Layton Stewart",
           "type": "Penalty - Scored",
-          "text": "Layton Stewart (Inverness Caledonian Thistle) Penalty - Scored at 84'",
+          "is_own_goal": false,
+          "is_penalty": true,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -127,7 +128,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-23T20:46:02Z",
-      "updated_at": "2026-12-23T21:16:07Z",
+      "updated_at": "2026-12-23T21:21:00Z",
       "last_verified_at": "2026-12-23T20:46:02Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
