@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-26T16:46:00Z",
+  "last_updated_utc": "2026-12-26T16:50:56Z",
   "total_records": 216,
   "matches": [
     {
@@ -73,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:30:55Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:30:55Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -150,7 +150,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-26T16:25:56Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:25:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -198,6 +198,15 @@
           "score": "0-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-26T16:50:56Z",
+          "timestamp_wita": "2026-12-26T23:50:56.511657+07:00",
+          "clock": "90'",
+          "minute": 90,
+          "score": "0-2",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -211,9 +220,20 @@
           "text": "Kristian Dennis (Altrincham) Goal at 82'",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 86,
+          "clock_display": "86'",
+          "period": 2,
+          "team": "Altrincham",
+          "scorer": "Lucas Weaver",
+          "type": "Goal",
+          "text": "Lucas Weaver (Altrincham) Goal at 86'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-1",
+      "current_score": "0-2",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -226,11 +246,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401889127 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401889127 masih berstatus Second Half (Skor saat ini: 0-2). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -281,7 +301,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -358,7 +378,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -456,7 +476,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -511,7 +531,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -559,6 +579,15 @@
           "score": "1-0",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-26T16:50:56Z",
+          "timestamp_wita": "2026-12-26T23:50:56.637123+07:00",
+          "clock": "90'+5'",
+          "minute": 90,
+          "score": "1-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
@@ -572,9 +601,20 @@
           "text": "Goal! Queens Park Rangers 1, Bristol City 0. Isak Alemayehu (Queens Park Rangers) left footed shot from the centre of the box to the bottom left corner. Assisted by Glen Kamara.",
           "time_approximate": false,
           "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 90,
+          "clock_display": "90'+2'",
+          "period": 2,
+          "team": "Bristol City",
+          "scorer": "Sam Greenwood",
+          "type": "Goal",
+          "text": "Goal! Queens Park Rangers 1, Bristol City 1. Sam Greenwood (Bristol City) right footed shot from very close range to the high centre of the goal.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "1-0",
+      "current_score": "1-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -587,11 +627,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:15:50Z",
-      "updated_at": "2026-12-26T16:45:59Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:15:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401880069 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401880069 masih berstatus Second Half (Skor saat ini: 1-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -641,13 +681,14 @@
         {
           "minute": 85,
           "clock_display": "85'",
-          "period": 2,
-          "team": "Motherwell",
+          "period": 0,
+          "team_id": "266",
           "scorer": "Dylan Levitt",
           "type": "Goal",
-          "text": "Dylan Levitt (Motherwell) Goal at 85'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -663,7 +704,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:15:50Z",
-      "updated_at": "2026-12-26T16:46:00Z",
+      "updated_at": "2026-12-26T16:50:56Z",
       "last_verified_at": "2026-12-26T16:15:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
