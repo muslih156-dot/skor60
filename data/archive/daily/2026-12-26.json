@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-26",
-  "last_updated_utc": "2026-12-26T16:40:56Z",
+  "last_updated_utc": "2026-12-26T16:46:00Z",
   "total_records": 10,
   "matches": [
     {
@@ -50,13 +50,14 @@
         {
           "minute": 73,
           "clock_display": "73'",
-          "period": 2,
-          "team": "Dunfermline Athletic",
+          "period": 0,
+          "team_id": "265",
           "scorer": "Josh Cooper",
           "type": "Goal",
-          "text": "Josh Cooper (Dunfermline Athletic) Goal at 73'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-0",
@@ -72,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:30:55Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:30:55Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -149,7 +150,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-26T16:25:56Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:25:56Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -188,10 +189,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-26T16:45:59Z",
+          "timestamp_wita": "2026-12-26T23:45:59.839269+07:00",
+          "clock": "85'",
+          "minute": 85,
+          "score": "0-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 82,
+          "clock_display": "82'",
+          "period": 2,
+          "team": "Altrincham",
+          "scorer": "Kristian Dennis",
+          "type": "Goal",
+          "text": "Kristian Dennis (Altrincham) Goal at 82'",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "0-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -204,11 +226,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401889127 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401889127 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -259,7 +281,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -336,7 +358,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -399,24 +421,26 @@
         {
           "minute": 70,
           "clock_display": "70'",
-          "period": 2,
-          "team": "Burton Albion",
+          "period": 0,
+          "team_id": "2567",
           "scorer": "Gbemi Kingslyn Arubi",
           "type": "Goal",
-          "text": "Gbemi Kingslyn Arubi (Burton Albion) Goal at 70'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         },
         {
           "minute": 77,
           "clock_display": "77'",
-          "period": 2,
-          "team": "Sheffield Wednesday",
+          "period": 0,
+          "team_id": "399",
           "scorer": "Jamal Lowe",
           "type": "Goal",
-          "text": "Jamal Lowe (Sheffield Wednesday) Goal at 77'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-1",
@@ -432,7 +456,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -487,7 +511,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-26T16:20:48Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:20:48Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -526,10 +550,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-26T16:45:59Z",
+          "timestamp_wita": "2026-12-26T23:45:59.946063+07:00",
+          "clock": "90'",
+          "minute": 90,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 86,
+          "clock_display": "86'",
+          "period": 2,
+          "team": "Queens Park Rangers",
+          "scorer": "Isak Alemayehu",
+          "type": "Goal",
+          "text": "Goal! Queens Park Rangers 1, Bristol City 0. Isak Alemayehu (Queens Park Rangers) left footed shot from the centre of the box to the bottom left corner. Assisted by Glen Kamara.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -542,11 +587,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:15:50Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:45:59Z",
       "last_verified_at": "2026-12-26T16:15:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401880069 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401880069 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -581,23 +626,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2026-12-26T16:46:00Z",
+          "timestamp_wita": "2026-12-26T23:46:00.053173+07:00",
+          "clock": "90'",
+          "minute": 90,
+          "score": "0-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
-          "minute": 57,
-          "clock_display": "57'",
-          "period": 0,
-          "team_id": "256",
-          "scorer": "Yang Hyun-Jun",
+          "minute": 85,
+          "clock_display": "85'",
+          "period": 2,
+          "team": "Motherwell",
+          "scorer": "Dylan Levitt",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Dylan Levitt (Motherwell) Goal at 85'",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-0",
+      "current_score": "0-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -610,11 +663,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-26T16:15:50Z",
-      "updated_at": "2026-12-26T16:40:56Z",
+      "updated_at": "2026-12-26T16:46:00Z",
       "last_verified_at": "2026-12-26T16:15:50Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401878302 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401878302 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
