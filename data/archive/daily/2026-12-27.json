@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-27",
-  "last_updated_utc": "2026-12-27T16:41:07Z",
+  "last_updated_utc": "2026-12-27T16:46:03Z",
   "total_records": 3,
   "matches": [
     {
@@ -50,13 +50,14 @@
         {
           "minute": 74,
           "clock_display": "74'",
-          "period": 2,
-          "team": "Lommel SK",
+          "period": 0,
+          "team_id": "22269",
           "scorer": "Don-Angelo Konadu",
           "type": "Penalty - Scored",
-          "text": "Don-Angelo Konadu (Lommel SK) Penalty - Scored at 74'",
+          "is_own_goal": false,
+          "is_penalty": true,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -72,7 +73,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2026-12-27T16:26:06Z",
-      "updated_at": "2026-12-27T16:41:07Z",
+      "updated_at": "2026-12-27T16:46:03Z",
       "last_verified_at": "2026-12-27T16:26:06Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
