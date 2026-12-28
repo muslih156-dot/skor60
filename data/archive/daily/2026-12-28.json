@@ -1,6 +1,6 @@
 {
   "trading_day": "2026-12-28",
-  "last_updated_utc": "2026-12-28T16:46:01Z",
+  "last_updated_utc": "2026-12-28T16:50:57Z",
   "total_records": 1,
   "matches": [
     {
@@ -59,13 +59,26 @@
         {
           "minute": 60,
           "clock_display": "60'",
-          "period": 2,
-          "team": "Barrow",
+          "period": 0,
+          "team_id": "642",
           "scorer": "Siyabonga Ligendza",
           "type": "Goal",
-          "text": "Siyabonga Ligendza (Barrow) Goal at 60'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
+        },
+        {
+          "minute": 83,
+          "clock_display": "83'",
+          "period": 0,
+          "team_id": "633",
+          "scorer": "Charlie Kirk",
+          "type": "Goal",
+          "is_own_goal": false,
+          "is_penalty": false,
+          "time_approximate": false,
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "1-1",
@@ -81,7 +94,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-28T16:21:02Z",
-      "updated_at": "2026-12-28T16:46:01Z",
+      "updated_at": "2026-12-28T16:50:57Z",
       "last_verified_at": "2026-12-28T16:21:02Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
