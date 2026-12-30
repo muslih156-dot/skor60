@@ -1,6 +1,6 @@
 {
   "trading_month": "2026-12",
-  "last_updated_utc": "2026-12-30T21:26:08Z",
+  "last_updated_utc": "2026-12-30T21:31:08Z",
   "total_records": 236,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-30T21:05:55Z",
-      "updated_at": "2026-12-30T21:26:08Z",
+      "updated_at": "2026-12-30T21:31:08Z",
       "last_verified_at": "2026-12-30T21:05:55Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -99,40 +99,59 @@
           "score": "0-1",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2026-12-30T21:31:08Z",
+          "timestamp_wita": "2026-12-31T04:31:08.287329+07:00",
+          "clock": "Final",
+          "minute": null,
+          "score": "0-2",
+          "match_status": "Final",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 72,
           "clock_display": "72'",
-          "period": 0,
-          "team_id": "349",
+          "period": 2,
+          "team": "AFC Bournemouth",
           "scorer": "David Brooks",
-          "type": "Goal - Volley",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "type": "Goal",
+          "text": "Goal! Crystal Palace 0, Bournemouth 1. David Brooks (Bournemouth) left footed shot from the right side of the box to the bottom left corner.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 90,
+          "clock_display": "90'+2'",
+          "period": 2,
+          "team": "AFC Bournemouth",
+          "scorer": "Justin Kluivert",
+          "type": "Penalty - Scored",
+          "text": "Goal! Crystal Palace 0, Bournemouth 2. Justin Kluivert (Bournemouth) converts the penalty with a right footed shot to the bottom right corner.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "0-1",
-      "final_score": null,
-      "match_status": "Second Half",
-      "settlement_status": "PENDING",
-      "result": "PENDING",
-      "profit": 0,
-      "roi_contribution": 0.0,
-      "simulated_profit": 0,
-      "simulated_roi_contribution": 0.0,
-      "actual_profit": 0,
-      "actual_roi_contribution": 0.0,
+      "current_score": "0-2",
+      "final_score": "0-2",
+      "match_status": "Final",
+      "settlement_status": "SETTLED",
+      "result": "WIN",
+      "profit": 28500,
+      "roi_contribution": 57.0,
+      "simulated_profit": 40000,
+      "simulated_roi_contribution": 80.0,
+      "actual_profit": 28500,
+      "actual_roi_contribution": 57.0,
       "is_major": true,
       "created_at": "2026-12-30T20:55:49Z",
-      "updated_at": "2026-12-30T21:26:08Z",
-      "last_verified_at": "2026-12-30T20:55:49Z",
-      "verification_status": "IN_PROGRESS_PENDING_FINAL",
+      "updated_at": "2026-12-30T21:31:08Z",
+      "last_verified_at": "2026-12-30T21:31:08Z",
+      "verification_status": "VERIFIED_OFFICIAL_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401879193 masih berstatus Second Half (Skor saat ini: 0-1). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401879193 masuk pada menit 62' dengan skor 0-0. Status resmi mencapai Final dengan skor akhir waktu normal 0-2. Minimal 1 gol tercipta setelah waktu entry sehingga dinyatakan WIN.",
       "audit_passed": true
     },
     {
