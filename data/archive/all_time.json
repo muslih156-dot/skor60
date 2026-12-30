@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2026-12-30T07:41:03Z",
+  "last_updated_utc": "2026-12-30T07:46:04Z",
   "total_records": 655,
   "matches": [
     {
@@ -51,13 +51,14 @@
         {
           "minute": 88,
           "clock_display": "88'",
-          "period": 2,
-          "team": "Perth Glory",
+          "period": 0,
+          "team_id": "20282",
           "scorer": "Ella Lincoln",
           "type": "Goal",
-          "text": "Goal! Brisbane Roar Women 0, Perth Glory 1. Ella Lincoln (Perth Glory) left footed shot from the centre of the box to the centre of the goal. Assisted by Sakura Leong.",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -73,7 +74,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2026-12-30T07:16:00Z",
-      "updated_at": "2026-12-30T07:41:02Z",
+      "updated_at": "2026-12-30T07:46:04Z",
       "last_verified_at": "2026-12-30T07:16:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -24644,7 +24645,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2026-12-30T07:41:02Z",
+      "updated_at": "2026-12-30T07:46:04Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
