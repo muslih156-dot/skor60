@@ -1,6 +1,6 @@
 {
   "trading_month": "2027-01",
-  "last_updated_utc": "2027-01-02T17:20:58Z",
+  "last_updated_utc": "2027-01-02T17:25:54Z",
   "total_records": 10,
   "matches": [
     {
@@ -35,10 +35,31 @@
           "score": "0-0",
           "match_status": "Second Half",
           "note": "ENTRY"
+        },
+        {
+          "timestamp_utc": "2027-01-02T17:25:53Z",
+          "timestamp_wita": "2027-01-03T00:25:53.988689+07:00",
+          "clock": "67'",
+          "minute": 67,
+          "score": "1-0",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
-      "goal_events": [],
-      "current_score": "0-0",
+      "goal_events": [
+        {
+          "minute": 65,
+          "clock_display": "65'",
+          "period": 2,
+          "team": "Brest",
+          "scorer": "Ludovic Ajorque",
+          "type": "Goal",
+          "text": "Goal! Brest 1, Marseille 0. Ludovic Ajorque (Brest) left footed shot from the centre of the box to the top left corner.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        }
+      ],
+      "current_score": "1-0",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -51,11 +72,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2027-01-02T17:20:52Z",
-      "updated_at": "2027-01-02T17:20:58Z",
+      "updated_at": "2027-01-02T17:25:53Z",
       "last_verified_at": "2027-01-02T17:20:52Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401876367 masih berstatus Second Half (Skor saat ini: 0-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401876367 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
