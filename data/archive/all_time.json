@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2027-01-02T16:41:16Z",
+  "last_updated_utc": "2027-01-02T16:45:52Z",
   "total_records": 668,
   "matches": [
     {
@@ -52,7 +52,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2027-01-02T16:35:47Z",
-      "updated_at": "2027-01-02T16:41:16Z",
+      "updated_at": "2027-01-02T16:45:52Z",
       "last_verified_at": "2027-01-02T16:35:47Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -106,13 +106,14 @@
         {
           "minute": 81,
           "clock_display": "81'",
-          "period": 2,
-          "team": "Exeter City",
+          "period": 0,
+          "team_id": "324",
           "scorer": "Taylor Perry",
           "type": "Goal",
-          "text": "Taylor Perry (Exeter City) Goal at 81'",
+          "is_own_goal": false,
+          "is_penalty": false,
           "time_approximate": false,
-          "source": "ESPN_SUMMARY_KEY_EVENTS"
+          "source": "ESPN_OFFICIAL_DETAIL"
         }
       ],
       "current_score": "0-1",
@@ -128,7 +129,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2027-01-02T16:21:05Z",
-      "updated_at": "2027-01-02T16:41:16Z",
+      "updated_at": "2027-01-02T16:45:52Z",
       "last_verified_at": "2027-01-02T16:21:05Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -183,7 +184,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": false,
       "created_at": "2027-01-02T16:21:05Z",
-      "updated_at": "2027-01-02T16:41:16Z",
+      "updated_at": "2027-01-02T16:45:52Z",
       "last_verified_at": "2027-01-02T16:21:05Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -260,7 +261,7 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2027-01-02T16:21:05Z",
-      "updated_at": "2027-01-02T16:41:16Z",
+      "updated_at": "2027-01-02T16:45:52Z",
       "last_verified_at": "2027-01-02T16:21:05Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
@@ -25681,7 +25682,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2027-01-02T16:41:16Z",
+      "updated_at": "2027-01-02T16:45:52Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
