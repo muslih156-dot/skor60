@@ -1,7 +1,7 @@
 {
   "system": "TRADING BOLA MENIT 60 - LAST GOAL SYSTEM",
   "version": "2.1",
-  "last_updated_utc": "2027-01-02T17:35:55Z",
+  "last_updated_utc": "2027-01-02T17:41:14Z",
   "total_records": 669,
   "matches": [
     {
@@ -45,23 +45,53 @@
           "score": "1-0",
           "match_status": "Second Half",
           "note": "GOAL DETECTED"
+        },
+        {
+          "timestamp_utc": "2027-01-02T17:41:14Z",
+          "timestamp_wita": "2027-01-03T00:41:14.572113+07:00",
+          "clock": "83'",
+          "minute": 83,
+          "score": "2-1",
+          "match_status": "Second Half",
+          "note": "GOAL DETECTED"
         }
       ],
       "goal_events": [
         {
           "minute": 65,
           "clock_display": "65'",
-          "period": 0,
-          "team_id": "6997",
+          "period": 2,
+          "team": "Brest",
           "scorer": "Ludovic Ajorque",
           "type": "Goal",
-          "is_own_goal": false,
-          "is_penalty": false,
+          "text": "Goal! Brest 1, Marseille 0. Ludovic Ajorque (Brest) left footed shot from the centre of the box to the top left corner.",
           "time_approximate": false,
-          "source": "ESPN_OFFICIAL_DETAIL"
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 77,
+          "clock_display": "77'",
+          "period": 2,
+          "team": "Brest",
+          "scorer": "Ludovic Ajorque",
+          "type": "Goal",
+          "text": "Goal! Brest 2, Marseille 0. Ludovic Ajorque (Brest) left footed shot from the centre of the box to the high centre of the goal. Assisted by Giovani Versini following a fast break.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
+        },
+        {
+          "minute": 79,
+          "clock_display": "79'",
+          "period": 2,
+          "team": "Marseille",
+          "scorer": "Amine Gouiri",
+          "type": "Goal",
+          "text": "Goal! Brest 2, Marseille 1. Amine Gouiri (Marseille) right footed shot from the centre of the box to the bottom left corner. Assisted by Amine Harit with a through ball.",
+          "time_approximate": false,
+          "source": "ESPN_SUMMARY_KEY_EVENTS"
         }
       ],
-      "current_score": "1-0",
+      "current_score": "2-1",
       "final_score": null,
       "match_status": "Second Half",
       "settlement_status": "PENDING",
@@ -74,11 +104,11 @@
       "actual_roi_contribution": 0.0,
       "is_major": true,
       "created_at": "2027-01-02T17:20:52Z",
-      "updated_at": "2027-01-02T17:35:55Z",
+      "updated_at": "2027-01-02T17:41:14Z",
       "last_verified_at": "2027-01-02T17:20:52Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
-      "audit_explanation": "Pertandingan 401876367 masih berstatus Second Half (Skor saat ini: 1-0). Menunggu status Final resmi dari provider (PENDING).",
+      "audit_explanation": "Pertandingan 401876367 masih berstatus Second Half (Skor saat ini: 2-1). Menunggu status Final resmi dari provider (PENDING).",
       "audit_passed": true
     },
     {
@@ -25793,7 +25823,7 @@
       "actual_roi_contribution": null,
       "is_major": false,
       "created_at": "2026-11-27T21:31:00Z",
-      "updated_at": "2027-01-02T17:35:55Z",
+      "updated_at": "2027-01-02T17:41:14Z",
       "last_verified_at": "2026-11-27T21:31:00Z",
       "verification_status": "IN_PROGRESS_PENDING_FINAL",
       "revision_history": [],
